@@ -1,4 +1,4 @@
-![http://story-creation.googlecode.com/svn/trunk/Wiki/wiki_title-mini.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/wiki_title-mini.jpg)
+![wiki_title-mini.jpg](assets/story/Wiki/wiki_title-mini.jpg)
   * [Historical Overview](Storywiki-HistoricalOverview)
     * [Timeline](Storywiki-Timeline)
     * [Hints & Mysteries](Storywiki-SC2Mysteries)

@@ -1,5 +1,5 @@
 # Slylandro #
-![http://story-creation.googlecode.com/svn/trunk/Races/Slylandro/slylandro-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Slylandro/slylandro-000.png)
+![slylandro-000.png](assets/story/Races/Slylandro/slylandro-000.png)
   * **Connected races:** [Mmrnmhrm](Storywiki-Mmrnmhrm)
   * **Connected devices:**
   * **SC2 Dialogues** [Available here (Home World)](http://uqm.stack.nl/diff/slyhome.html)

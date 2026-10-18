@@ -1,5 +1,5 @@
 # Faz #
-![http://story-creation.googlecode.com/svn/trunk/Races/Faz/faz-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Faz/faz-000.png)
+![faz-000.png](assets/story/Races/Faz/faz-000.png)
 
   * **Connected races:** [Melnorme](Storywiki-Melnorme), [Spathi](Storywiki-Spathi)
   * **Connected devices:** [Slave-Shield Buster](Storywiki-SlaveShieldBuster) [Melnorme FunROM](Storywiki-MelnormeFunROM)
@@ -13,7 +13,7 @@
   * They have three eyes. The animation of these eyes show much about their disturbed psyche: from time to time one of the three twitches instead of blinking. The eyes might be irritated to show some extra psycho.
   * The Faz is held in a capsule. the "helmet" is the top part of the capsule and it's being held from the top by a mechanical arm or a pillar. The lower part of the capsule is transparent, which shows the vestigial body floating in greenish preservation liquid.
   * When seen from above, the art could show a series of hundreds or thousand upon thousands of Faz capsules, all connected together _a la matrix_
-![http://story-creation.googlecode.com/svn/trunk/Races/Faz/faz1.jpg](http://story-creation.googlecode.com/svn/trunk/Races/Faz/faz1.jpg)
+![faz1.jpg](assets/story/Races/Faz/faz1.jpg)
 
 ## Historical Info ##
 

@@ -1,5 +1,5 @@
 # Star Bases #
-![http://story-creation.googlecode.com/svn/trunk/Wiki/starbase.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/starbase.jpg)
+![starbase.jpg](assets/story/Wiki/starbase.jpg)
 
 In Project6014, star bases would serve multiple functions.
 In addition to being a place where one can meet a slave shielded race, nearly every significant race would have a starbase (possibly with different design or look, however).

@@ -1,5 +1,5 @@
 # Chenjesu #
-![http://story-creation.googlecode.com/svn/trunk/Races/Chenjesu/Chenjesu_WickedWebart.jpg](http://story-creation.googlecode.com/svn/trunk/Races/Chenjesu/Chenjesu_WickedWebart.jpg) _[art by wickedwebart](http://wickedwebart.deviantart.com/art/Star-Control-1-The-Chenjesu-277527052)_
+![Chenjesu_WickedWebart.jpg](assets/story/Races/Chenjesu/Chenjesu_WickedWebart.jpg) _[art by wickedwebart](http://wickedwebart.deviantart.com/art/Star-Control-1-The-Chenjesu-277527052)_
   * **Connected races:** [Chmrr](Chmrr), [Mmrnmhrm](Storywiki-Mmrnmhrm)
   * **Connected devices:**
   * **Mood:** Relaxed, Wise, Slow to respond or react, Strategic

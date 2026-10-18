@@ -14,7 +14,7 @@ This can only be done with the help of the Chmrr, after they have been fixed and
 We know from the [ending of SC2](Storywiki-HistoricalOverview) that you will eventually grow old with Talana on Unzervalt, and have little children who ask you how your story ended.
 We learn from this clip that you didn't make it back to Unzervalt immediately but was delayed for another adventure (this one!) and could only come back home 5 years later.
 
-![http://story-creation.googlecode.com/svn/trunk/Wiki/ending-004.png](http://story-creation.googlecode.com/svn/trunk/Wiki/ending-004.png)
+![ending-004.png](assets/story/Wiki/ending-004.png)
 
 This tells us that the story currently happening is happening not long after the end of SC2, and that it has to resolve within a timespan of maximum 4-5 years. We also know that the current story must end with the player obtaining the Mark-II ship, which looks like an Arilou vessel. (flying saucer kind of model).
 

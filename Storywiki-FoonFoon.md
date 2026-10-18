@@ -1,5 +1,5 @@
 # Foon-Foon #
-![http://story-creation.googlecode.com/svn/trunk/Races/FoonFoon/foonfoon-000.png](http://story-creation.googlecode.com/svn/trunk/Races/FoonFoon/foonfoon-000.png)
+![foonfoon-000.png](assets/story/Races/FoonFoon/foonfoon-000.png)
 
 ## Historical info ##
 The Foon-foon are physically rather weak, and were quickly subjugated by the Baul. Like the last time, they got only one overmind who gives the mild psychic influence that tells them to be peaceful, which had the side-effect that they had virtually no weapons to use against the Baul.

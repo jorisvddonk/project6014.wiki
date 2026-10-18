@@ -29,7 +29,7 @@ This is the Wiki Home.  Ideally, all other Wiki pages should be accessible from 
 
   * Older material
     * [ChmmrExplorer](ChmmrExplorer) - early documentation on the first new ship
-    * [Melnorme dialogue tree](https://github.com/jorisvddonk/project6014/blob/master/sc2/doc/mod/melnorme.png)
+    * [Melnorme dialogue tree](assets/project6014/sc2/doc/mod/melnorme.png)
 
 ## Administration ##
 

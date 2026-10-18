@@ -1,5 +1,5 @@
 # Traddash #
-![http://story-creation.googlecode.com/svn/trunk/Races/Thraddash/thraddash-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Thraddash/thraddash-000.png)
+![thraddash-000.png](assets/story/Races/Thraddash/thraddash-000.png)
   * **Connected races:** [Ilwrath](Storywiki-Ilwrath), [UrQuan](Storywiki-UrQuan)
   * **Connected devices:**
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Thraddash)

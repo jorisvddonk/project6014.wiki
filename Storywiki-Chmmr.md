@@ -1,5 +1,5 @@
 # Chmmr #
-![http://story-creation.googlecode.com/svn/trunk/Races/Chmmr/chmmr-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Chmmr/chmmr-000.png)
+![chmmr-000.png](assets/story/Races/Chmmr/chmmr-000.png)
   * **Connected races:** [Mmrnmhrm](Storywiki-Mmrnmhrm), [Taalo](Storywiki-Taalo), [VUX](VUX), [Spathi](Storywiki-Spathi), [Chenjesu](Storywiki-Chenjesu)
   * **Connected devices:** [TaaloFix](TaaloFix), [MmrnmhrmFix](Storywiki-MmrnmhrmFix), [SlaveShieldBuster](Storywiki-SlaveShieldBuster)
   * **Mood:** Assertive, Monotone voice, Robotic, Drastic, Emotionless

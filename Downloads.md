@@ -52,8 +52,8 @@ _Released 16th Jan 2012_
 | **File** | **Type** | **Size** | **Download** | **Download mirrors** |
 |:---------|:---------|:---------|:-------------|:---------------------|
 | Source .tar.gz ([revision 2202](https://github.com/jorisvddonk/project6014)) | Source   | 16.1 MB  |              | [Mirror 1](http://www.stack.nl/~joris/p6014/0.2.1/p6014-0.2.1-src.tar.gz) |
-| starmap-red.png| Map      |6.4 MB    |[Giant Star Map (red)](https://github.com/jorisvddonk/project6014/blob/master/tools/map/starmap-red.png)  | [Mirror 1 ](http://www.deviantart.com/download/279923412/project_6014_starmap___red_by_dczanik-d4mnqac.png)|
-| starmap-blue.png| Map      |6.4 MB    |[Giant Star Map (blue)](https://github.com/jorisvddonk/project6014/blob/master/tools/map/starmap-blue.png)  | [Mirror 1 ](http://www.deviantart.com/download/279835061/project_6014__star_map_blue_by_dczanik-d4mlu45.png)|
+| starmap-red.png| Map      |6.4 MB    |[Giant Star Map (red)](assets/project6014/tools/map/starmap-red.png)  | [Mirror 1 ](http://www.deviantart.com/download/279923412/project_6014_starmap___red_by_dczanik-d4mnqac.png)|
+| starmap-blue.png| Map      |6.4 MB    |[Giant Star Map (blue)](assets/project6014/tools/map/starmap-blue.png)  | [Mirror 1 ](http://www.deviantart.com/download/279835061/project_6014__star_map_blue_by_dczanik-d4mlu45.png)|
 | starmap-spoilerfree-a4.pdf| Map      | 0.08 MB  | [Spoiler-free A4-printable starmap](https://github.com/jorisvddonk/project6014/releases/download/0.2.1/starmap-spoilerfree-a4.pdf) | [Mirror 1](http://www.stack.nl/~joris/p6014/starmap-spoilerfree-a4.pdf)|
 | starmap-spoilerfree.svg (interactive) | Map      | 0.4 MB   | [Interactive starmap](https://github.com/jorisvddonk/project6014/releases/download/0.2.1/starmap-spoilerfree.svg) | [Mirror 1](http://www.stack.nl/~joris/p6014/starmap-spoilerfree.svg) |
 

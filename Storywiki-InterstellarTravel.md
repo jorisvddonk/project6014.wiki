@@ -1,5 +1,5 @@
 # Interstellar Travel #
-![http://story-creation.googlecode.com/svn/trunk/Wiki/intro-005.png](http://story-creation.googlecode.com/svn/trunk/Wiki/intro-005.png)
+![intro-005.png](assets/story/Wiki/intro-005.png)
 Quasispace portals are weak points caused by [IDF](IDF)
 > _The portal you passed through is a rarity, a natural point of
 > interdimensional fatigue_

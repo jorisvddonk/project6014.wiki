@@ -1,5 +1,5 @@
 # Mmrnmhrm #
-![http://story-creation.googlecode.com/svn/trunk/Races/Mmrnmhrm/MmrnmhrmSC1.png](http://story-creation.googlecode.com/svn/trunk/Races/Mmrnmhrm/MmrnmhrmSC1.png)
+![MmrnmhrmSC1.png](assets/story/Races/Mmrnmhrm/MmrnmhrmSC1.png)
   * **Connected races:** [Chmmr](Storywiki-Chmmr), [Faz](Storywiki-Faz), [Slylandro](Storywiki-Slylandro)
   * **Connected devices:** [MmrnmhrmFix](Storywiki-MmrnmhrmFix) for Chmmr, [Power Core](Storywiki-ReactorCorePowerUnit)
   * **Mood:** Robotic, Monotonous voice, computing

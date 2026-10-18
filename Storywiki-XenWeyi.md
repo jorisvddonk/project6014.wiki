@@ -1,5 +1,5 @@
 # Xen-Weyi #
-![http://story-creation.googlecode.com/svn/trunk/Races/XenWeyi/xenweyi-000.png](http://story-creation.googlecode.com/svn/trunk/Races/XenWeyi/xenweyi-000.png)
+![xenweyi-000.png](assets/story/Races/XenWeyi/xenweyi-000.png)
   * **Connected races:** [Baul](Storywiki-Baul), [Shofixti](Storywiki-Shofixti)
   * **Connected devices:** [GenesisDevice](GenesisDevice), [SlaveShieldBuster](Storywiki-SlaveShieldBuster)
 

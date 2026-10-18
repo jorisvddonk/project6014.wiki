@@ -2,7 +2,7 @@
 
 # Storylines #
 
-![http://story-creation.googlecode.com/svn/trunk/Wiki/credback-small.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/credback-small.jpg)
+![credback-small.jpg](assets/story/Wiki/credback-small.jpg)
 
 _**NOTE:** This page used to be the mission page. It has gone through major changes but the original page has been kept for reference purposes [here](Storywiki-Missions)._
 

@@ -1,5 +1,5 @@
 # Story #
-![http://story-creation.googlecode.com/svn/trunk/Wiki/boxSC2.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/boxSC2.jpg)
+![boxSC2.jpg](assets/story/Wiki/boxSC2.jpg)
 
 This is your starting point to help us build the story. The various themes underlying the story can be discussed in here:
 

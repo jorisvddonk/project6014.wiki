@@ -1,5 +1,5 @@
 # Melnorme #
-![http://story-creation.googlecode.com/svn/trunk/Races/Melnorme/melnorme-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Melnorme/melnorme-000.png)
+![melnorme-000.png](assets/story/Races/Melnorme/melnorme-000.png)
   * **Connected races:** [Faz](Storywiki-Faz), [Spathi](Storywiki-Spathi)
   * **Connected devices:**
   * **Mood:** Connected, Businessman, Informed

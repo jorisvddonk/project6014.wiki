@@ -1,5 +1,5 @@
 # Mycon #
-![http://story-creation.googlecode.com/svn/trunk/Races/Mycon/mycon-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Mycon/mycon-000.png)
+![mycon-000.png](assets/story/Races/Mycon/mycon-000.png)
   * **Connected races:**
   * **Connected devices:**
   * **Mood:** Religious, Mysterious, Strange, Not making sense

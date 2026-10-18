@@ -1,5 +1,5 @@
 # Taalo #
-![http://story-creation.googlecode.com/svn/trunk/Races/Taalo/taalo1.jpg](http://story-creation.googlecode.com/svn/trunk/Races/Taalo/taalo1.jpg)
+![taalo1.jpg](assets/story/Races/Taalo/taalo1.jpg)
   * **Connected races:** [Ariloulaleelay](Storywiki-Ariloulaleelay), [Orz](Storywiki-Orz)
   * **Connected devices:** [TaaloFix](TaaloFix) for Chmmr, [OrzSpaceEscapeDevice](Storywiki-OrzSpaceEscapeDevice)
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Taalo)

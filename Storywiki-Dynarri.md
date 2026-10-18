@@ -1,5 +1,5 @@
 # Dynarri #
-![http://story-creation.googlecode.com/svn/trunk/Races/Dynarri/talkingpet-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Dynarri/talkingpet-000.png)
+![talkingpet-000.png](assets/story/Races/Dynarri/talkingpet-000.png)
   * **Connected races:** [Ur-Quan]
   * **Connected devices:**
   * **Mood:** Cunning, manipulator

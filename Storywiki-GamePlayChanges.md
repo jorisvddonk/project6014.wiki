@@ -38,7 +38,7 @@ This page describes the changes in game play mechanics between UQM and Project60
     * Special (tells you if a device is located there or any other special condition, providing you have discovered it first)
     * A symbolic map of the star system can be opened to show the star and each planet. You can then hover over each individual planet to check the individual status with the above information (mineral scanned, bio scanned, homeworld race, rainbow, special devices) per planet. The planet sub screen could look like this:
 
-![http://story-creation.googlecode.com/svn/trunk/Wiki/solarsystem_comp.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/solarsystem_comp.jpg)
+![solarsystem_comp.jpg](assets/story/Wiki/solarsystem_comp.jpg)
   * Special conditions on various systems (such as the presence of alien homeworld or rainbow worlds) now changes the starmap and can be seen directly on the starmap (once discovered) if you activate this option while browsing the starmap
 
   * Another starmap options you can toggle using the mouse allows the display of the galaxy constellations (draws links between stars and adds name). Perhaps both this point and the previous one could be combined by having access to two maps: the real starmap and the tactical map. The tactical map would use symbols instead of real star drawings to let you understand what's going on at the political, story and resource level.

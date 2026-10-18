@@ -1,5 +1,5 @@
 # Androsynth #
-![http://story-creation.googlecode.com/svn/trunk/Races/Androsynth/androsyn.gif](http://story-creation.googlecode.com/svn/trunk/Races/Androsynth/androsyn.gif)
+![androsyn.gif](assets/story/Races/Androsynth/androsyn.gif)
   * **Connected races:** [Orz](Storywiki-Orz)
   * **Connected devices:** [OrzSpaceEscapeDevice](Storywiki-OrzSpaceEscapeDevice), [TemporalWrapper](Storywiki-TemporalWrapper)
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Androsynth)

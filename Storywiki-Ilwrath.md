@@ -1,5 +1,5 @@
 # Ilwrath #
-![http://story-creation.googlecode.com/svn/trunk/Races/Ilwrath/ilwrath-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Ilwrath/ilwrath-000.png)
+![ilwrath-000.png](assets/story/Races/Ilwrath/ilwrath-000.png)
   * **Connected races:**
   * **Connected devices:**
   * **Mood:** Evil, Hunting, Condescending

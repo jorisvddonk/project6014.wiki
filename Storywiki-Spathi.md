@@ -1,5 +1,5 @@
 # Spathi #
-![http://story-creation.googlecode.com/svn/trunk/Races/Spathi/spathi-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Spathi/spathi-000.png)
+![spathi-000.png](assets/story/Races/Spathi/spathi-000.png)
   * **Connected races:** [Chmmr](Storywiki-Chmmr), [Melnorme](Storywiki-Melnorme), [Xen-Weyi](Storywiki-XenWeyi)
   * **Connected devices:** [Slave-Shield Buster](Storywiki-SlaveShieldBuster), [Slave-Shield Generator](Storywiki-SlaveShieldGenerator)
   * **SC2 Dialogues** [Available here (Fwiffo)](http://uqm.stack.nl/diff/spathi.html)
@@ -16,7 +16,7 @@ As the NAFS emerged victorious and estabilished itself as an official entity, th
 
 To tell the truth, the Spathi never expected making contact with aliens for a period of indefinitely -- though preferably VERY, VERY, VERY -- long time, and didn't plan to take any part in an inter-species community ever again. The Safe Ones saw that it's safer to keep good relations with people who can just pass their planet's defenses, but they didn't want to lower the Slave-Shield as a requisite for members to keep relations with others open. They refused membership, but they proposed to provide services through the facilities left on the abandoned moon of Spathiwa for the protectorship of the Chmmr.
 
-![http://story-creation.googlecode.com/svn/trunk/Races/SafeOnes/safeones-000.png](http://story-creation.googlecode.com/svn/trunk/Races/SafeOnes/safeones-000.png)
+![safeones-000.png](assets/story/Races/SafeOnes/safeones-000.png)
 
 _Note that only the Chmmr are important to them. If other races want to protect them they're welcome, nevertheless other races couldn't actually harm them under a Slave-Shield._
 

@@ -1,5 +1,5 @@
 # Baul #
-![http://story-creation.googlecode.com/svn/trunk/Races/Baul/baul-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Baul/baul-000.png)
+![baul-000.png](assets/story/Races/Baul/baul-000.png)
   * **Connected races:** [Foon-Foon](Storywiki-FoonFoon), [Lurg](Storywiki-Lurg)
   * **Connected devices:**
 

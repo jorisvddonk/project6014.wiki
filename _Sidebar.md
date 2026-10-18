@@ -19,7 +19,7 @@
         * [Online Dialog Tool](http://mooses.nl/uqm/wip/js-dialogue/#)
     * Older material
       * [Chmmr Explorer](ChmmrExplorer)
-      * [Melnorme dialogue tree](https://github.com/jorisvddonk/project6014/blob/master/sc2/doc/mod/melnorme.png)
+      * [Melnorme dialogue tree](assets/project6014/sc2/doc/mod/melnorme.png)
   * Administration
     * Project [Rules](Rules)
     * Want to help? [HelpingOutIntroduction](HelpingOutIntroduction)

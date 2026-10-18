@@ -1,5 +1,5 @@
 # Shofixti #
-![http://story-creation.googlecode.com/svn/trunk/Races/Shofixti/shofixti-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Shofixti/shofixti-000.png)
+![shofixti-000.png](assets/story/Races/Shofixti/shofixti-000.png)
   * **Connected races:** [XenWeyi](Storywiki-XenWeyi), [Yehat](Storywiki-Yehat)
   * **Connected devices:** [Genesis Device](GenesisDevice)
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/shofixt.html)
@@ -22,7 +22,7 @@ From that point on, the Shofixti race was considered extinct, except one particu
 
 ... More coming soon ...
 
-![http://story-creation.googlecode.com/svn/trunk/Races/Shofixti/shofixtibase-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Shofixti/shofixtibase-000.png)
+![shofixtibase-000.png](assets/story/Races/Shofixti/shofixtibase-000.png)
 
 ## Tanaka ##
 

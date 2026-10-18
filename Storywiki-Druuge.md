@@ -1,5 +1,5 @@
 # Druuge #
-![http://story-creation.googlecode.com/svn/trunk/Races/Druuge/druuge-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Druuge/druuge-000.png)
+![druuge-000.png](assets/story/Races/Druuge/druuge-000.png)
   * **Connected races:** Corrupted [Chmrr](Chmrr)
   * **Connected devices:**
   * **Mood:** Cunning, pompous, cheaters

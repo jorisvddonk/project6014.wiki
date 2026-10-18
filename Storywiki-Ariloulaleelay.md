@@ -1,5 +1,5 @@
 # Arilou Lalee'lay #
-![http://story-creation.googlecode.com/svn/trunk/Races/Arilou/arilou-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Arilou/arilou-000.png)
+![arilou-000.png](assets/story/Races/Arilou/arilou-000.png)
   * **Connected races:** [Orz](Storywiki-Orz), [Taalo](Storywiki-Taalo)
   * **Connected devices:** [TemporalWrapper](Storywiki-TemporalWrapper)
   * **Mood:** Eery, strange, all-knowing, secretive, old

@@ -2,10 +2,10 @@
 
 The goal is to create a master flowchart containing the critical path (the minimal steps required for the player) to achieve victory (or get to one of the multiple ending).
 
-![http://story-creation.googlecode.com/svn/trunk/StoryConstruction/FlowChartExample.jpg](http://story-creation.googlecode.com/svn/trunk/StoryConstruction/FlowChartExample.jpg)
+![FlowChartExample.jpg](assets/story/StoryConstruction/FlowChartExample.jpg)
 
 To get a feel of how this would look like, we have created the flowchart for our beloved original Star Control II game.
-You can access the [SC2 story flowchart in PDF here](http://story-creation.googlecode.com/svn/trunk/StoryConstruction/SC2_storyflow.pdf).
+You can access the [SC2 story flowchart in PDF here](assets/story/StoryConstruction/SC2_storyflow.pdf).
 
 In this diagram, we should find in one quick glance:
   * A list of all the key events (red squares).  Each one should link to the list of [events](Storywiki-MainEvents) on this wiki.
@@ -16,6 +16,6 @@ In this diagram, we should find in one quick glance:
 
 ## Project 6014 Story Flowchart ##
 
-The **[Project 6014 story flowchart](http://story-creation.googlecode.com/svn/trunk/StoryConstruction/6014_StoryFlow_Jan19.pptx)** is a work in progress and will be updated regularly as we figure out how our story elements connect with each other.
+The **[Project 6014 story flowchart](assets/story/StoryConstruction/6014_StoryFlow_Jan19.pptx)** is a work in progress and will be updated regularly as we figure out how our story elements connect with each other.
 
-NOTE: if you can't open it in power point 2010, you can use this [PDF version](http://story-creation.googlecode.com/svn/trunk/StoryConstruction/6014_StoryFlow_Jan19.pdf) instead.
+NOTE: if you can't open it in power point 2010, you can use this [PDF version](assets/story/StoryConstruction/6014_StoryFlow_Jan19.pdf) instead.

@@ -1,5 +1,5 @@
 # Lurg #
-![http://story-creation.googlecode.com/svn/trunk/Races/Lurg/lurg-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Lurg/lurg-000.png)
+![lurg-000.png](assets/story/Races/Lurg/lurg-000.png)
   * **Connected races:**
   * **Connected devices:**
 

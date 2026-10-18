@@ -1,5 +1,5 @@
 # Nnngn #
-![http://story-creation.googlecode.com/svn/trunk/Races/Nnngn/nnngn.jpg](http://story-creation.googlecode.com/svn/trunk/Races/Nnngn/nnngn.jpg)
+![nnngn.jpg](assets/story/Races/Nnngn/nnngn.jpg)
   * **Connected races:**
   * **Connected devices:** [NnngnCommunicationTool](Storywiki-NnngnCommunicationTool) that you need to speak to these guys, [BlackOrb](Storywiki-BlackOrb)
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Nnngn)

@@ -1,5 +1,5 @@
 # Ur-Quan Kohr-Ah #
-![http://story-creation.googlecode.com/svn/trunk/Races/KohrAh/kohrah-000.png](http://story-creation.googlecode.com/svn/trunk/Races/KohrAh/kohrah-000.png)
+![kohrah-000.png](assets/story/Races/KohrAh/kohrah-000.png)
 
   * **Connected races:**
   * **Connected devices:**

@@ -1,6 +1,6 @@
 # Introduction #
 
-![https://github.com/jorisvddonk/project6014/blob/master/sc2/doc/mod/ChmmrExplorer.jpg](https://github.com/jorisvddonk/project6014sc2/doc/mod/ChmmrExplorer.jpg)
+![ChmmrExplorer.jpg](assets/project6014/sc2/doc/mod/ChmmrExplorer.jpg)
 
 > Your ship is an Explorer vessel, ideally suited to the task required of it.
 

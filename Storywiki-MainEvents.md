@@ -1,5 +1,5 @@
 # Main Events in the Galaxy #
-![http://story-creation.googlecode.com/svn/trunk/Wiki/nebula-small.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/nebula-small.jpg)
+![nebula-small.jpg](assets/story/Wiki/nebula-small.jpg)
 
 Unaware of the players as the game starts, a series of important events are already in motion. This page describes the overall main background events that are currently in play in Project6014.
 

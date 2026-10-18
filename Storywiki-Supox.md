@@ -1,5 +1,5 @@
 # Supox #
-![http://story-creation.googlecode.com/svn/trunk/Races/Supox/supox-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Supox/supox-000.png)
+![supox-000.png](assets/story/Races/Supox/supox-000.png)
   * **Connected races:**
   * **Connected devices:**
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/supox.html)

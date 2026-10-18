@@ -1,5 +1,5 @@
 # Vux #
-![http://story-creation.googlecode.com/svn/trunk/Races/Vux/vux-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Vux/vux-000.png)
+![vux-000.png](assets/story/Races/Vux/vux-000.png)
   * **Connected races:** [Chmmr](Storywiki-Chmmr)
   * **Connected devices:** [SlaveShieldBuster](Storywiki-SlaveShieldBuster), [ReactorCorePowerUnit](Storywiki-ReactorCorePowerUnit), [SunDevice](Storywiki-SunDevice)
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/vux.html)

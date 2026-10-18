@@ -1,5 +1,5 @@
 # Ur-Quan Kzer-Za #
-![http://story-creation.googlecode.com/svn/trunk/Races/UrQuan/urquan-000.png](http://story-creation.googlecode.com/svn/trunk/Races/UrQuan/urquan-000.png)
+![urquan-000.png](assets/story/Races/UrQuan/urquan-000.png)
 
 
   * **Connected races:** [UrQuan KohrAh](Storywiki-KohrAh)

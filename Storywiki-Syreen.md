@@ -1,5 +1,5 @@
 # Syreen #
-![http://story-creation.googlecode.com/svn/trunk/Races/Syreen/syreen-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Syreen/syreen-000.png)
+![syreen-000.png](assets/story/Races/Syreen/syreen-000.png)
   * **Connected races:** [Vux](Storywiki-Vux)
   * **Connected devices:**
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/syreen.html)
@@ -20,8 +20,8 @@ Picture: possible graphics for the Syreen starbase captain.
 
 ![http://i.imgur.com/Cmwa3.png](http://i.imgur.com/Cmwa3.png)
 
-![http://story-creation.googlecode.com/svn/trunk/Races/Syreen/syreenhome-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Syreen/syreenhome-000.png)
+![syreenhome-000.png](assets/story/Races/Syreen/syreenhome-000.png)
 
 Another interesting one, to show how syreen aren't all with the same standards we have in our own society on earth:
 
-![http://story-creation.googlecode.com/svn/trunk/Races/Syreen/syreenbase-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Syreen/syreenbase-000.png)
+![syreenbase-000.png](assets/story/Races/Syreen/syreenbase-000.png)
