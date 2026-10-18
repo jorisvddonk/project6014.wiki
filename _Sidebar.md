@@ -9,7 +9,7 @@
       * [The Pages of Now and Forever](http://star-control.com/community/viewforum.php?f=9)
   * Development
     * DesignNotes
-    * [Story Wiki](http://code.google.com/p/story-creation/wiki/Welcome?tm=6)
+    * [Story Wiki](Storywiki)
     * Implementation details
       * [Ship Sizes](ShipSizes.md)
       * [Ship Creation](ShipCreation.md)
