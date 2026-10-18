@@ -2,8 +2,8 @@
 
 This page covers the background story and the state of the galaxy before the new story begins. It will help story creators remember the details of the original Star Control 2 game, and help define the background story that happened to the galaxy in the four years between episode 1 and the sequel.
 
-  * [Hints and unresolved mysteries in the Star Control 2 universe](Storywiki-SC2Mysteries.md)
-  * [Timeline](Storywiki-Timeline.md)
+  * [Hints and unresolved mysteries in the Star Control 2 universe](Storywiki-SC2Mysteries)
+  * [Timeline](Storywiki-Timeline)
 
 ## The ending of the previous game ##
 

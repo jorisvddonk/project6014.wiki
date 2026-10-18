@@ -1,6 +1,6 @@
 # Baul #
 
-  * **Connected races:** [Foon-Foon](FoonFoon.md), [Lurg](Lurg.md)
+  * **Connected races:** [Foon-Foon](FoonFoon), [Lurg](Lurg)
   * **Connected devices:**
 
 ## Historical info ##

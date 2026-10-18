@@ -15,7 +15,7 @@ http://tortoisesvn.net/downloads.html
 
   * Then for the URL of the repository use (notice the **s** in https) :
 
-https://project6014.googlecode.com/svn/trunk/
+https://github.com/jorisvddonk/project6014
 
   * By default the code will be downloaded to C:\Mystuff\Project6014. Change it if you want and validate.
 

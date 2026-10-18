@@ -1,6 +1,6 @@
 # Melnorme FunROMs #
 
-[Fwiffo](Storywiki-Spathi.md) is in possession of five video games, one of which shares the fundamental code with the [Faz](Storywiki-Faz.md) VR. He color coded them because -- like most Spathi -- he can't remember their names properly.
+[Fwiffo](Storywiki-Spathi) is in possession of five video games, one of which shares the fundamental code with the [Faz](Storywiki-Faz) VR. He color coded them because -- like most Spathi -- he can't remember their names properly.
 
 The Captain has to make Fwiffo describe these games and refer to the Faz philosopher's description of his VR world. The Captain can use the matching game to predict events in the virtual reality and prove that it's an artificial illusion.
 

@@ -3,41 +3,41 @@
 This is a list of tasks, missions, and side-quests for the player to complete. These are reasons for the player to visit these races or pick up these objects to finish the game.
 
 ## MAIN QUEST ##
-  * Complete the [Mmrnmhrm](Storywiki-Mmrnmhrm.md) Quest.
+  * Complete the [Mmrnmhrm](Storywiki-Mmrnmhrm) Quest.
   * Go to the Mother Ark, now orbiting (Mmrnmhrm hideout).
   * Learn that the Mother Ark can help in the main quest.
-  * Complete [Faz](Storywiki-Faz.md) Quest.
+  * Complete [Faz](Storywiki-Faz) Quest.
   * Come back to the Mother Ark with a Central Nexus absorbed, and let the Mother Ark AI migrate into the Explorer.
 
 
-## [Baul](Storywiki-Baul.md) ##
+## [Baul](Storywiki-Baul) ##
 
 **"HELP THE BOSS"**
 
   * Visit the Boss at (Foon-Foon homeworld) and learn about the Boss' problem with the rebels.
   * Make a deal with the Boss and take a Baul observer escort.
-  * Go to (Rebel Base) and destroy the [Foon-Foon](Storywiki-FoonFoon.md) Typhoons there.
+  * Go to (Rebel Base) and destroy the [Foon-Foon](Storywiki-FoonFoon) Typhoons there.
   * Bring the Baul observer escort back to the Boss at (Foon-Foon homeworld)
 
 **"HELP THE OVERBOSS"**
 
-  * Learn the location of (Baul homeworld) from [Melnorme](Storywiki-Melnorme.md) or [Baul](Storywiki-Baul.md)
+  * Learn the location of (Baul homeworld) from [Melnorme](Storywiki-Melnorme) or [Baul](Storywiki-Baul)
   * Visit the Overboss at (Baul homeworld) and make a deal with him.
   * Complete the Foon-Foon quest.
   * Defeat the Boss' Punisher.
 
-## [Faz](Storywiki-Faz.md) ##
+## [Faz](Storywiki-Faz) ##
 
   * Go to (Faz Homeworld)
-  * Use [Slave-Shield Buster](Storywiki-SlaveShieldBuster.md)
+  * Use [Slave-Shield Buster](Storywiki-SlaveShieldBuster)
   * Search surface buildings for the source of the carrier wave.
   * Wake up the Faz Philosopher, and learn more about his VR world.
-  * Visit Fwiffo at (Epsilon Gruis IA), and learn about his [Melnorme FunROMs](MelnormeFunROMs.md).
+  * Visit Fwiffo at (Epsilon Gruis IA), and learn about his [Melnorme FunROMs](MelnormeFunROMs).
   * Borrow a FunROM from Fwiffo, the one that best resemble the Faz Philosopher's description.
   * Wake up the Faz Philosopher on (Faz Homeworld), and answer a series of questions correctly to make him wake the rest of the Faz.
-  * Take the [Central Nexus](CentralNexus.md).
+  * Take the [Central Nexus](CentralNexus).
 
-## [Foon-Foon](Storywiki-FoonFoon.md) ##
+## [Foon-Foon](Storywiki-FoonFoon) ##
 
   * Go to Androsynth sanctuary (Armstrong const.) OR visit a Melnorme Trader for information on the location of the rebel base.
   * Ask Foon-Foon rebels at (Rebel Base) for information on the Cloaking technology and the plan to overthrow the Baul.
@@ -46,35 +46,35 @@ This is a list of tasks, missions, and side-quests for the player to complete. T
   * Enter the orbit of (Foon-Foon Moon) and use Stealth Lander.
   * Destroy Moon Cannon within time limit.
 
-## [Mmrnmhrm](Storywiki-Mmrnmhrm.md) ##
+## [Mmrnmhrm](Storywiki-Mmrnmhrm) ##
 
   * Go to (Mmrnmhrm hideout)
-  * Find the Mother Ark on the surface, and learn that a [Power Core](PowerCore.md) is needed.
-  * Acquire Power Core by defeating DAX OR by defeating the [Foon-Foon](Storywiki-FoonFoon.md) Rebels.
+  * Find the Mother Ark on the surface, and learn that a [Power Core](PowerCore) is needed.
+  * Acquire Power Core by defeating DAX OR by defeating the [Foon-Foon](Storywiki-FoonFoon) Rebels.
   * Bring Power Core to (Mmrnmhrm hideout) and contact the Mother Ark with a lander. Use the Power Core in a new conversation option.
 
-## [Shofixti](Storywiki-Shofixti.md) ##
+## [Shofixti](Storywiki-Shofixti) ##
 
   * Learn of the Shofixti problem from Hiruko at Kyabetsu (Delta Gorno I)
-  * Complete the [Xen-Weyi](Storywiki-XenWeyi.md) quest "FREE THE XEN-WEYI!"
-  * Get the [Genesis Device](GenesisDevice.md) from the Xen-Weyi.
+  * Complete the [Xen-Weyi](Storywiki-XenWeyi) quest "FREE THE XEN-WEYI!"
+  * Get the [Genesis Device](GenesisDevice) from the Xen-Weyi.
   * Bring the Genesis Device to Kyabetsu and give it to Hiruko.
 
-## [Syreen](Storywiki-Syreen.md) ##
+## [Syreen](Storywiki-Syreen) ##
 
   * Visit the Syreen homeworld and tell them of your mission.
   * They will give you a new ship.
 
-## [Xen-Weyi](Storywiki-XenWeyi.md) ##
+## [Xen-Weyi](Storywiki-XenWeyi) ##
 
 **"FREE THE XEN-WEYI!"**
-  * Learn the location of (Xen-Weyi homeworld) from the [Melnorme](Storywiki-Melnorme.md) OR [Baul](Storywiki-Baul.md)
+  * Learn the location of (Xen-Weyi homeworld) from the [Melnorme](Storywiki-Melnorme) OR [Baul](Storywiki-Baul)
   * Go to (Xen-Weyi homeworld)
-  * Use [Slave-Shield Buster](Storywiki-SlaveShieldBuster.md)
+  * Use [Slave-Shield Buster](Storywiki-SlaveShieldBuster)
 
 **"SAVE THE XEN-WEYI!"**
   * Complete the "FREE THE XEN-WEYI!" quest.
   * Go to Spathiwa (Epsilon Gruis I).
-  * Use [Slave-Shield Buster](Storywiki-SlaveShieldBuster.md) on Spathiwa.
-  * Get [Slave-Shield Generator](Storywiki-SlaveShieldGenerator.md) from the Spathiwans.
+  * Use [Slave-Shield Buster](Storywiki-SlaveShieldBuster) on Spathiwa.
+  * Get [Slave-Shield Generator](Storywiki-SlaveShieldGenerator) from the Spathiwans.
   * Go back to (Xen-Weyi homeworld) in time and give the Slave-Shield Generator to the Xen-Weyi.

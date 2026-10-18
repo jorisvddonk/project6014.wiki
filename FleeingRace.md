@@ -1,6 +1,6 @@
 # FleeingRace #
 
-connected Races:**[KohrAh](KohrAh.md)**
+connected Races:**[KohrAh](KohrAh)**
 
 # Summary Info #
 

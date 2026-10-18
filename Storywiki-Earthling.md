@@ -1,6 +1,6 @@
 # Earthlings #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Earthlings/graeme-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Earthlings/graeme-000.png)
-  * **Connected races:** [Syreen](Storywiki-Syreen.md)
+  * **Connected races:** [Syreen](Storywiki-Syreen)
   * **Connected Devices:**
   * **Mood:** Diplomatic, Heroic, Human!
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Humans)
@@ -8,7 +8,7 @@
   * **SC2 Dialogues** [Available here (Starbase)](http://uqm.stack.nl/diff/starbas.html)
 
 ## Special OP division ##
-  * [Corridor Nine research & special op division](Storywiki-CorridorNine.md)
+  * [Corridor Nine research & special op division](Storywiki-CorridorNine)
 
 ## Ender ##
 ![http://story-creation.googlecode.com/svn/trunk/Races/Earthlings/ender-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Earthlings/ender-000.png)

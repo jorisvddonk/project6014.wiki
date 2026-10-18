@@ -1,11 +1,11 @@
 # Xen-Weyi #
 
-  * **Connected races:** [Baul](Baul.md), [Shofixti](Shofixti.md)
-  * **Connected devices:** [GenesisDevice](GenesisDevice.md), [SlaveShieldBuster](SlaveShieldBuster.md)
+  * **Connected races:** [Baul](Baul), [Shofixti](Shofixti)
+  * **Connected devices:** [GenesisDevice](GenesisDevice), [SlaveShieldBuster](SlaveShieldBuster)
 
 ## Summary info ##
 
-You can hear about the existence of these guys from the [Melnorme](Melnorme.md).
+You can hear about the existence of these guys from the [Melnorme](Melnorme).
 
 **HISTORICAL INFO**
 

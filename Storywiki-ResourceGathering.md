@@ -44,7 +44,7 @@ Destroyed ship continue to provide RUs, as in the previous game. Since these are
 # Spending your resources #
 
 Spending your RU is much more varied in project 6014.
-RU can be used at any [starbase](starbase.md) to get fuel and crew.
+RU can be used at any [starbase](starbase) to get fuel and crew.
 Different starbase will also offer you to build different kind of ship to add in your armada, assuming you are allied with that race.
 Selling resources can earn a lot more credits if sold to the right place: each race will pay different prices for different kind of minerals.
 

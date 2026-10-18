@@ -29,7 +29,7 @@
 
 ## Demo 0.2.1 released! (16th Jan 2012) ##
 
-[Get it here](http://code.google.com/p/project6014/wiki/Downloads)
+[Get it here](Downloads)
 
 Enhanced new ships! They're now fun to play with or against! New graphics! Additional voice acting! Tons of bug fixes! All sorts of sweet stuff!
 
@@ -37,9 +37,9 @@ Bottom line: Even if you have downloaded 0.2.0, do yourself a favor and download
 
 ## Demo 0.2 released! (1st Dec 2011) ##
 
-[Get it here](http://code.google.com/p/project6014/wiki/Downloads)
+[Get it here](Downloads)
 
-The focus of this release has been incorporating the hi-res work of the [UQM-HD project](http://code.google.com/p/uqm-hd/).
+The focus of this release has been incorporating the hi-res work of the [UQM-HD project](https://web.archive.org/web/2015/http://code.google.com/p/uqm-hd/).
 
 Discussion of any bugs, issues, or suggestions (or compliments!) can be had in the forum threads at:
 
@@ -49,7 +49,7 @@ Discussion of any bugs, issues, or suggestions (or compliments!) can be had in t
 
 ## Demo 0.1 released! (1st Oct 2010) ##
 
-[Get it here](http://code.google.com/p/project6014/wiki/Downloads)
+[Get it here](Downloads)
 
 Project 6014 has released a demo for three operating systems: Windows, Linux and OSX.  Although this is nowhere near the full game, it:
 

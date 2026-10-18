@@ -7,7 +7,7 @@
 
 ## Summary info ##
 
-Core member of NAFS. Don't quite know what role they will play, but they will be loyal to the [Chmmr](Storywiki-Chmmr.md) and may be difficult to deal with when relations with Chmmr take a nose-dive.
+Core member of NAFS. Don't quite know what role they will play, but they will be loyal to the [Chmmr](Storywiki-Chmmr) and may be difficult to deal with when relations with Chmmr take a nose-dive.
 
 The starbase of the Yehat is in the works: you can visit it for nice graphics (Death star from the Return of the Jedi, anyone? ;), but it is yet unable to produce any services.
 

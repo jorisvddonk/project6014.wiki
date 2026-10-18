@@ -21,7 +21,7 @@ Let's keep that!
 
 ## Strong emotions ##
 
-There are races you just love to hate, like the [Druuge](Storywiki-Druuge.md)
+There are races you just love to hate, like the [Druuge](Storywiki-Druuge)
 Providing the player with a roller-coaster of great emotions - uplifting moments and utter crashes - is what makes the game fun and what keeps the player from feeling bored.
 
 ## Humor ##
@@ -45,20 +45,20 @@ Here are some possible questions raised by these ethical dilemmas:
 
 We've all have lived with our parents and wanted more freedom. But more freedom means more responsibility. Suddenly, we have freedom, but in some ways we saddle ourselves with less freedom as we now have bills to pay.
 
-  * The [Arilou](Storywiki-Ariloulaleelay.md): They treat us like children. Now, going out on our own will mean facing the [Nnngh](Nnngh.md).
+  * The [Arilou](Storywiki-Ariloulaleelay): They treat us like children. Now, going out on our own will mean facing the [Nnngh](Nnngh).
 
   * Earth: The CHMMR have taken care of almost all of Earth's needs. Perhaps they ground the ships due to suspected traitors. Earth may not have a shield over their head, but are they willing to put up with CHMMR dictating Earthlings can't leave their "house"? If there are no bars, could it still be a prison?
 
-  * [Syreen](Storywiki-Syreen.md): Still reluctant to move out. They've become used to their "prison". Like a kid who never wants to leave home. They've lost their warrior spirit.
+  * [Syreen](Storywiki-Syreen): Still reluctant to move out. They've become used to their "prison". Like a kid who never wants to leave home. They've lost their warrior spirit.
 
-  * [Druuge](Storywiki-Druuge.md): Perhaps freeing people enslaved by the Druuge. The price of freedom means more death.
+  * [Druuge](Storywiki-Druuge): Perhaps freeing people enslaved by the Druuge. The price of freedom means more death.
 
-  * [Spathi](Storywiki-Spathi.md): Again the theme of slavery in SC2. They put themselves INTO prison. Perhaps deal with the consequences of such a decision. Perhaps their population is nearing starvation because they don't have anything to keep their population in check.
+  * [Spathi](Storywiki-Spathi): Again the theme of slavery in SC2. They put themselves INTO prison. Perhaps deal with the consequences of such a decision. Perhaps their population is nearing starvation because they don't have anything to keep their population in check.
 
-  * [Vux](Storywiki-Vux.md): What are they willing to pay for freedom again?
+  * [Vux](Storywiki-Vux): What are they willing to pay for freedom again?
 
-  * [Chmmr](Storywiki-Chmmr.md): The price of freedom? Eternal vigilance. But there dangers everywhere. Paranoia can set in. (Think of the US reaction post 9/11)
+  * [Chmmr](Storywiki-Chmmr): The price of freedom? Eternal vigilance. But there dangers everywhere. Paranoia can set in. (Think of the US reaction post 9/11)
 
-  * [Androsynth](Storywiki-Androsynth.md): Slaves to Earth themselves. What was the price of freedom to them?
+  * [Androsynth](Storywiki-Androsynth): Slaves to Earth themselves. What was the price of freedom to them?
 
-  * [Shofixti](Storywiki-Shofixti.md): Their price for freedom was the cost of their own sun & planet. Now, fighting off extinction, they have clung to religion. Even at the cost of common sense. Are you really free if you shackle yourself with ancient superstitions?
+  * [Shofixti](Storywiki-Shofixti): Their price for freedom was the cost of their own sun & planet. Now, fighting off extinction, they have clung to religion. Even at the cost of common sense. Are you really free if you shackle yourself with ancient superstitions?

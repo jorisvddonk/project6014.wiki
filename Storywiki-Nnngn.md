@@ -1,7 +1,7 @@
 # Nnngn #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Nnngn/nnngn.jpg](http://story-creation.googlecode.com/svn/trunk/Races/Nnngn/nnngn.jpg)
   * **Connected races:**
-  * **Connected devices:** [NnngnCommunicationTool](Storywiki-NnngnCommunicationTool.md) that you need to speak to these guys, [BlackOrb](Storywiki-BlackOrb.md)
+  * **Connected devices:** [NnngnCommunicationTool](Storywiki-NnngnCommunicationTool) that you need to speak to these guys, [BlackOrb](Storywiki-BlackOrb)
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Nnngn)
 
 > _- We are many places, at many **times**. This place is an easy place...
@@ -30,7 +30,7 @@ Here is the [related entry of the Ultronomicon](http://wiki.uqm.stack.nl/%22They
 
 ## Summary info ##
 
-Principle antagonists.  Ancient. They manipulate gravity waves naturally as the [Chmmr](Storywiki-Chmmr.md) do hyperwaves, and are very advanced in gravitational tech. Could be implied that they're composed of dark matter.
+Principle antagonists.  Ancient. They manipulate gravity waves naturally as the [Chmmr](Storywiki-Chmmr) do hyperwaves, and are very advanced in gravitational tech. Could be implied that they're composed of dark matter.
 
 Nnngn can be discerned as a strong gravity lens from afar... and at close zoom as a shifty, shadowy, "wraithlike" creature. The community of Nnngn form a hive mind.
 
@@ -52,7 +52,7 @@ There are several possible ways to win/lose the game:
   1. Good ending. Amass enough allies / right equipment to attack the Nnngn's boss. Win the fight and your allies help you. WIN!
   1. Alternative good ending. Steal Nnngn's devices, sneak into the Nnngn's boss system and use their own tools against themselves!!
 
-The 4. and 5. could and maybe should be combined. To get the good endings it is required to have enough allies: You must fix the Chmmr, enroll Faz into your ranks, give [Shofixti](Storywiki-Shofixti.md) their new homeworld, maybe free the [VUX](VUX.md), and not kill both [SlaveRace](SlaveRace.md) and [MasterRace](MasterRace.md) etc.
+The 4. and 5. could and maybe should be combined. To get the good endings it is required to have enough allies: You must fix the Chmmr, enroll Faz into your ranks, give [Shofixti](Storywiki-Shofixti) their new homeworld, maybe free the [VUX](VUX), and not kill both [SlaveRace](SlaveRace) and [MasterRace](MasterRace) etc.
 
 ## Detailed info ##
 

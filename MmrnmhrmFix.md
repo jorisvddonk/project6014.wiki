@@ -1,6 +1,6 @@
 # Chmmr fix from Mmrnmhrm #
 
-  * **Connected races:** [Mmrnmhrm](Mmrnmhrm.md), [Chmmr](Chmmr.md)
-  * **Connected Devices:** [TaaloFix](TaaloFix.md) for Chmmr
+  * **Connected races:** [Mmrnmhrm](Mmrnmhrm), [Chmmr](Chmmr)
+  * **Connected Devices:** [TaaloFix](TaaloFix) for Chmmr
 
 You get this from the Mmrnmhrm to fix the machine part of the broken Chmmr.

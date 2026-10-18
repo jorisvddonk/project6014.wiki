@@ -1,8 +1,8 @@
 # Faz #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Faz/faz-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Faz/faz-000.png)
 
-  * **Connected races:** [Melnorme](Storywiki-Melnorme.md), [Spathi](Storywiki-Spathi.md)
-  * **Connected devices:** [Slave-Shield Buster](Storywiki-SlaveShieldBuster.md) [Melnorme FunROM](Storywiki-MelnormeFunROM.md)
+  * **Connected races:** [Melnorme](Storywiki-Melnorme), [Spathi](Storywiki-Spathi)
+  * **Connected devices:** [Slave-Shield Buster](Storywiki-SlaveShieldBuster) [Melnorme FunROM](Storywiki-MelnormeFunROM)
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Faz)
 
 ## Appearance ##

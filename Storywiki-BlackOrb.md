@@ -1,7 +1,7 @@
 # Black Orb #
 
-  * **Connected races:** [Exotics](Exotics.md), [Lurg](Storywiki-Lurg.md)
-  * **Connected Devices:** [PrecursorShip](PrecursorShip.md)
+  * **Connected races:** [Exotics](Exotics), [Lurg](Storywiki-Lurg)
+  * **Connected Devices:** [PrecursorShip](PrecursorShip)
 
 Ancient tool used by the Precursors, but possibly even older than the Precursors. The Orb is a powerful gravitational manipulation tool, which does weird things to gravity waves on a galaxy-wide scale.
 

@@ -2,7 +2,7 @@
 ![http://story-creation.googlecode.com/svn/trunk/Races/UrQuan/urquan-000.png](http://story-creation.googlecode.com/svn/trunk/Races/UrQuan/urquan-000.png)
 
 
-  * **Connected races:** [UrQuan KohrAh](Storywiki-KohrAh.md)
+  * **Connected races:** [UrQuan KohrAh](Storywiki-KohrAh)
   * **Connected devices:**
   * **Mood:** Dark, merciless
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Ur-Quan_Kohr-Ah)

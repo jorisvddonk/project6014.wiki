@@ -1,17 +1,17 @@
 # Exotics communication tool #
 
-  * **Connected races:** [Exotics](Exotics.md),
+  * **Connected races:** [Exotics](Exotics),
   * **Connected Devices:**
 
 You need this to speak to Exotics.
 
-> (I suggest merging this with the [BlackOrb](BlackOrb.md). See above. (Or perhaps this device needs a Black Orb to function) -- jorisvddonk)
+> (I suggest merging this with the [BlackOrb](BlackOrb). See above. (Or perhaps this device needs a Black Orb to function) -- jorisvddonk)
 
 Three alternatives:
 
-  1. Maybe the Earth/[Chmmr](Chmmr.md) scientists would whip this device up after you�ve encountered & talked to an Exotic ship once (and lived to tell the tale). After visiting the starbase after the encounter, the commander would state that a team of their best Xeno-Linguistics starts working right away based on the recorded material from the encounter. The device (or rather, software ;) would be ready in a, say, two month's time. (The exact time wouldn't be told beforehand, but when visiting the starbase and enquiring about it he'd get info, like "it's nowhere near", "I think we've found logical connections between some syllables", "The team sent a message 'we're close to a breakthrough here... buzz off and let us work!'", "It's almost finished!" etc.
+  1. Maybe the Earth/[Chmmr](Chmmr) scientists would whip this device up after you�ve encountered & talked to an Exotic ship once (and lived to tell the tale). After visiting the starbase after the encounter, the commander would state that a team of their best Xeno-Linguistics starts working right away based on the recorded material from the encounter. The device (or rather, software ;) would be ready in a, say, two month's time. (The exact time wouldn't be told beforehand, but when visiting the starbase and enquiring about it he'd get info, like "it's nowhere near", "I think we've found logical connections between some syllables", "The team sent a message 'we're close to a breakthrough here... buzz off and let us work!'", "It's almost finished!" etc.
   1. Alternatively an Exotic needs to be captured and taken through a portal (I was thinking a Chmmr tractor beam would be necessary for that, so they'd have to be fixed by then). Then the Exotic would be taken to study by the Chmmr/humans.
-  1. Or, you can use a [Taalo](Taalo.md) shield equivalent (or maybe a missile "dump-web", which attaches to a exotics's ship with does the same thing as a Taalo shield) to cut an exotic ship off from their hive mind. They can then interrogate the exotic using a psychics to get anything useful out of it. Maybe the [Syreen](Syreen.md)? Or, since we already have some plot elements for the Syreen, but not for the [Yehat](Yehat.md)/Pkunk, so we enroll Pkunk for this.
+  1. Or, you can use a [Taalo](Taalo) shield equivalent (or maybe a missile "dump-web", which attaches to a exotics's ship with does the same thing as a Taalo shield) to cut an exotic ship off from their hive mind. They can then interrogate the exotic using a psychics to get anything useful out of it. Maybe the [Syreen](Syreen)? Or, since we already have some plot elements for the Syreen, but not for the [Yehat](Yehat)/Pkunk, so we enroll Pkunk for this.
 
 Which subplot do we choose for getting the communication tool???
 

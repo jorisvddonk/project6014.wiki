@@ -1,7 +1,7 @@
 # Chmmr #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Chmmr/chmmr-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Chmmr/chmmr-000.png)
-  * **Connected races:** [Mmrnmhrm](Storywiki-Mmrnmhrm.md), [Taalo](Storywiki-Taalo.md), [VUX](VUX.md), [Spathi](Storywiki-Spathi.md), [Chenjesu](Storywiki-Chenjesu.md)
-  * **Connected devices:** [TaaloFix](TaaloFix.md), [MmrnmhrmFix](Storywiki-MmrnmhrmFix.md), [SlaveShieldBuster](Storywiki-SlaveShieldBuster.md)
+  * **Connected races:** [Mmrnmhrm](Storywiki-Mmrnmhrm), [Taalo](Storywiki-Taalo), [VUX](VUX), [Spathi](Storywiki-Spathi), [Chenjesu](Storywiki-Chenjesu)
+  * **Connected devices:** [TaaloFix](TaaloFix), [MmrnmhrmFix](Storywiki-MmrnmhrmFix), [SlaveShieldBuster](Storywiki-SlaveShieldBuster)
   * **Mood:** Assertive, Monotone voice, Robotic, Drastic, Emotionless
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Chmmr)
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/chmmr.html)
@@ -10,9 +10,9 @@
 
 Core member and leader of the New Alliance of Free Stars (NAFS).
 
-The hybridisation of the two races was not complete due to premature interference by Zelnick's (your) [SunDevice](Storywiki-SunDevice.md) in Star Control II. They kind of work properly, they're doing a great job of hunting down [KohrAh](Storywiki-KohrAh.md). However they seem to not quite have developed the knack for race-relations. They have slave shielded VUX and [Mycon](Storywiki-Mycon.md) due to them being categorised as bad guys.
+The hybridisation of the two races was not complete due to premature interference by Zelnick's (your) [SunDevice](Storywiki-SunDevice) in Star Control II. They kind of work properly, they're doing a great job of hunting down [KohrAh](Storywiki-KohrAh). However they seem to not quite have developed the knack for race-relations. They have slave shielded VUX and [Mycon](Storywiki-Mycon) due to them being categorised as bad guys.
 
-The Chmmr are efficient, but at the cost of their "humanity": they're domineering and paranoid in their need to control all the NAFS races. In effect they've almost become the new [UrQuan](Storywiki-UrQuan.md).
+The Chmmr are efficient, but at the cost of their "humanity": they're domineering and paranoid in their need to control all the NAFS races. In effect they've almost become the new [UrQuan](Storywiki-UrQuan).
 
 As you pilot around the galaxy speaking to various races the Chmmr become suspicious that you're undermining them (which you are) and stop giving you resources. As the game develops the Chmmr actively try and disrupt your activities, and may try to incarcerate you at some point.
 
@@ -20,7 +20,7 @@ As you pilot around the galaxy speaking to various races the Chmmr become suspic
 
 While this is happening, random glitches and lapses start appearing in Chmmr dialogue. These oddities get more and more regular when time passes. The Chmmr also might randomly start aborting conversations / running away / attacking you. Finally, after some months, they crash completely. Their ships will stay as dead hulls in space, and Procyon starbase cannot be used anymore - there are just broken Chmmr bodies there.
 
-Due to their mechanical nature, the Chmmr are not dead. They may be fixed.  You need to find a fix for both the Mmrnmhrm part and the [Chenjesu](Storywiki-Chenjesu.md) part of the Chmmr and a means of delivering these fixes to all the Chmmr individuals . These fixes can be found at [MmrnmhrmMotherArk](MmrnmhrmMotherArk.md) and the Taalo who reside in Orzspace.
+Due to their mechanical nature, the Chmmr are not dead. They may be fixed.  You need to find a fix for both the Mmrnmhrm part and the [Chenjesu](Storywiki-Chenjesu) part of the Chmmr and a means of delivering these fixes to all the Chmmr individuals . These fixes can be found at [MmrnmhrmMotherArk](MmrnmhrmMotherArk) and the Taalo who reside in Orzspace.
 
 > (Why would the player fix the Chmmr when they were trying to incarcerate the player and his ship? Provide a good reason why the player would do this, and attempt to make it clear to him (other aliens asking the player to **please** fix the Chmmr for some reason or another?) -- jorisvddonk)
 
@@ -32,9 +32,9 @@ Also, the good old Sun Device is in another secret Chmmr device stash. Or it SHO
 
 ## Detailed info ##
 
-The Chmmr started out quite ok, but have been slowly changing: they have retained little else from the [Chenjesu](Storywiki-Chenjesu.md) personality except a superiority complex. All the while they're reverting more and more to narrow-mindedness of poorly designed robots.
+The Chmmr started out quite ok, but have been slowly changing: they have retained little else from the [Chenjesu](Storywiki-Chenjesu) personality except a superiority complex. All the while they're reverting more and more to narrow-mindedness of poorly designed robots.
 
-The reason for the Chmmr degenerating comes from the Sun Device: The [Chenjesu](Storywiki-Chenjesu.md) sustained damage to their equivalent of DNA in the sudden burst of energy. This damage introduces nano/femtolevel faults and cracks in the crystaline structure of the Chmmr, and these faults keep growing and increasing over time. The "biology" of the Chmmr is such that it tries to circumvent the damage by re-routing more and more functionality via the Mmrnmhrm part of the Chmmr individual. At this point the performance of a Chmmr individual is already severely impaired. They might start acting erratically. Turn crazy. Eventually the strain is too much for the mechanics; The Mmrnmhrm part burns out, which finally kills the Chmmr.
+The reason for the Chmmr degenerating comes from the Sun Device: The [Chenjesu](Storywiki-Chenjesu) sustained damage to their equivalent of DNA in the sudden burst of energy. This damage introduces nano/femtolevel faults and cracks in the crystaline structure of the Chmmr, and these faults keep growing and increasing over time. The "biology" of the Chmmr is such that it tries to circumvent the damage by re-routing more and more functionality via the Mmrnmhrm part of the Chmmr individual. At this point the performance of a Chmmr individual is already severely impaired. They might start acting erratically. Turn crazy. Eventually the strain is too much for the mechanics; The Mmrnmhrm part burns out, which finally kills the Chmmr.
 
 **Q:** Ok, the Chmmr must have the equivalent of doctors so why don't they notice anything/do anything?
 
@@ -42,7 +42,7 @@ The reason for the Chmmr degenerating comes from the Sun Device: The [Chenjesu](
 
 ### Mmrnmrhm fix ###
 
-You must find and fix/activate the Mmrnmhrm Mother Ark and its escorting Mmrnmhrm ships. You can bring a Chmmr ship/individual to the Mother Ark for analyzing. The sophisticated machinery of the Ark can discover problems in both the [Chenjesu](Storywiki-Chenjesu.md) and Mmrnmhrm parts.
+You must find and fix/activate the Mmrnmhrm Mother Ark and its escorting Mmrnmhrm ships. You can bring a Chmmr ship/individual to the Mother Ark for analyzing. The sophisticated machinery of the Ark can discover problems in both the [Chenjesu](Storywiki-Chenjesu) and Mmrnmhrm parts.
 
 The Mmrnmhrm part fixes are then produced by the Ark. The Mmrnmhrm ships then travel to the Chmmr sphere of influence, find individual Chmmrs and replace the damaged parts.
 

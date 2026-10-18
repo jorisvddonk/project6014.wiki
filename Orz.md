@@ -1,7 +1,7 @@
 # Orz #
 
-  * **Connected races:** [Ariloulaleelay](Ariloulaleelay.md), [Taalo](Taalo.md), [Androsynth](Androsynth.md)
-  * **Connected devices:** [StarPortals](StarPortals.md) to OrzSpace
+  * **Connected races:** [Ariloulaleelay](Ariloulaleelay), [Taalo](Taalo), [Androsynth](Androsynth)
+  * **Connected devices:** [StarPortals](StarPortals) to OrzSpace
 
 ## Historical info ##
 

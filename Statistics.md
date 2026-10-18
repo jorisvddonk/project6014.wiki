@@ -8,7 +8,7 @@ We incorporated pretty much all of [The Ur-Quan Masters](http://www.ohloh.net/p/
 
 &lt;wiki:gadget url="http://www.ohloh.net/p/sc2/widgets/project\_basic\_stats.xml" height="220" border="1" /&gt;
 
-As Damon pointed out in a comment on [r2001](https://code.google.com/p/project6014/source/detail?r=2001) (13th Dec 2011):
+As Damon pointed out in a comment on [r2001](https://github.com/jorisvddonk/project6014) (13th Dec 2011):
 
 ```
   WoooHoo! 

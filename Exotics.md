@@ -3,11 +3,11 @@
 (Yup, not the best possible name... suggestions?)
 
   * **Connected races:**
-  * **Connected devices:** [ExoticsCommunicationTool](ExoticsCommunicationTool.md) that you need to speak to these guys, [BlackOrb](BlackOrb.md)
+  * **Connected devices:** [ExoticsCommunicationTool](ExoticsCommunicationTool) that you need to speak to these guys, [BlackOrb](BlackOrb)
 
 ## Summary info ##
 
-Principle antagonists.  Ancient. They manipulate gravity waves naturally as the [Chmmr](Chmmr.md) do hyperwaves, and are very advanced in gravitational tech. Could be implied that they're composed of dark matter.
+Principle antagonists.  Ancient. They manipulate gravity waves naturally as the [Chmmr](Chmmr) do hyperwaves, and are very advanced in gravitational tech. Could be implied that they're composed of dark matter.
 
 An Exotic individual can be discerned as a strong gravity lens from afar... and at close zoom as a shifty, shadowy, �wraithlike� creature. The community of Exotics form a hive mind.
 
@@ -29,7 +29,7 @@ There are several possible ways to win/lose the game:
   1. Good ending. Amass enough allies / right equipment to attack the Exotics' boss. Win the fight and your allies help you. WIN!
   1. Alternative good ending. Steal Exotics' devices, sneak into the exotics' boss system and use their own tools against themselves!!
 
-The 4. and 5. could and maybe should be combined. To get the good endings it is required to have enough allies: You must fix the Chmmr, enroll Faz into your ranks, give [Shofixti](Shofixti.md) their new homeworld, maybe free the [VUX](VUX.md), and not kill both [SlaveRace](SlaveRace.md) and [MasterRace](MasterRace.md) etc.
+The 4. and 5. could and maybe should be combined. To get the good endings it is required to have enough allies: You must fix the Chmmr, enroll Faz into your ranks, give [Shofixti](Shofixti) their new homeworld, maybe free the [VUX](VUX), and not kill both [SlaveRace](SlaveRace) and [MasterRace](MasterRace) etc.
 
 ## Detailed info ##
 

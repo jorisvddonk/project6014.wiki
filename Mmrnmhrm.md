@@ -1,7 +1,7 @@
 # Mmrnmhrm #
 
-  * **Connected races:** [Chmmr](Chmmr.md), [Faz](Faz.md), [Slylandro](Slylandro.md)
-  * **Connected devices:** [MmrnmhrmFix](MmrnmhrmFix.md) for Chmmr, [Power Core](ReactorCorePowerUnit.md)
+  * **Connected races:** [Chmmr](Chmmr), [Faz](Faz), [Slylandro](Slylandro)
+  * **Connected devices:** [MmrnmhrmFix](MmrnmhrmFix) for Chmmr, [Power Core](ReactorCorePowerUnit)
 
 ## Historical info ##
 
@@ -13,15 +13,15 @@ During the war, the Mmrnmhrm moved the Mother Ark out of harms way from Virginis
 
 ## The Mother Ark ##
 
-Information about the Ark's location can be learned from the [Slylandro](Slylandro.md).
+Information about the Ark's location can be learned from the [Slylandro](Slylandro).
 
-The lander party discover that the [Power Core](PowerCore.md) of the Mother Ark needs to be replaced. The NAFS have several starbases, but understandably the Captain can't just tear out their Cores. The solution presents itself once you locate the VUX rebel DAX and his secret starbase hideout. When you've defeated DAX and his cronies you can ransack the starbase and take its power core. The other option to obtain a Core is to ally yourself with the [Baul](Baul.md) Boss and eliminate the [Foon-Foon](FoonFoon.md) Rebels, and take _theirs_ instead.
+The lander party discover that the [Power Core](PowerCore) of the Mother Ark needs to be replaced. The NAFS have several starbases, but understandably the Captain can't just tear out their Cores. The solution presents itself once you locate the VUX rebel DAX and his secret starbase hideout. When you've defeated DAX and his cronies you can ransack the starbase and take its power core. The other option to obtain a Core is to ally yourself with the [Baul](Baul) Boss and eliminate the [Foon-Foon](FoonFoon) Rebels, and take _theirs_ instead.
 
 Once the Ark powers up, she and her children awake and she raises to orbit the planet and starts churning out more new X-Forms. Their SOI begins to grow. From now on you can talk to them. They're generally friendly and sympathetic, interested in the outcome of the war.
 
-Soon after the Mother Ark downloads the memories of her children, she realises that a war was fought while she was asleep. She'll link up to the Explorer, and will notice a Mmrnmhrm component fused with an alien lifeform. Talking to the Explorer she'll become to know about the Chenjesu and "The Process", and that the Explorer is infected. Fortunately the Mother Ark is capable of fixing the Mmrnmhrm part by creating a [software vaccine](MmrnmhrmFix.md), however applying it to the Chmmr is only effective when the cure to the crystalline part is also present.
+Soon after the Mother Ark downloads the memories of her children, she realises that a war was fought while she was asleep. She'll link up to the Explorer, and will notice a Mmrnmhrm component fused with an alien lifeform. Talking to the Explorer she'll become to know about the Chenjesu and "The Process", and that the Explorer is infected. Fortunately the Mother Ark is capable of fixing the Mmrnmhrm part by creating a [software vaccine](MmrnmhrmFix), however applying it to the Chmmr is only effective when the cure to the crystalline part is also present.
 
-To solve the Exotics puzzle we need the assistance of an AI with a complexity superior to every known artificial intelligence. The Mother Ark herself therefore is a key ingredient. The Captain can ask for her assistance, and she's willing to help, but there's a problem: she needs to migrate into the Explorer's computers, but the Explorer doesn't have the capacity required to contain her. The solution comes when the Explorer absorbs the [Nexus](Central.md) -- a data storage device that contains the Faz VR -- the [Faz](Faz.md) gives to the Captain.
+To solve the Exotics puzzle we need the assistance of an AI with a complexity superior to every known artificial intelligence. The Mother Ark herself therefore is a key ingredient. The Captain can ask for her assistance, and she's willing to help, but there's a problem: she needs to migrate into the Explorer's computers, but the Explorer doesn't have the capacity required to contain her. The solution comes when the Explorer absorbs the [Nexus](Central) -- a data storage device that contains the Faz VR -- the [Faz](Faz) gives to the Captain.
 
 If the Central Nexus is in place, the Mother Ark AI moves into the Explorer and blends with it's original AI. This means that from now on her voice replaces that of the original AI, and she'll make a few extra remarks -- advices, observations -- when the Captain talks with other races. The Mother Ark's body becomes a hollow Starbase, capable of constructing X-Forms for the Captain.
 

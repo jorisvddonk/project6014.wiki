@@ -8,4 +8,4 @@ Starbases are the cornerstone where ships are being built for most star race, in
 
 Allied races will provide the player with fuel and repairs on their starbases.  Armada ship has to be purchased at the starbase they are built.
 
-A permanent trader could also be available at each starbase - either [Melnorme](Storywiki-Melnorme.md) or [Druuge](Storywiki-Druuge.md), depending on how the story evolves.
+A permanent trader could also be available at each starbase - either [Melnorme](Storywiki-Melnorme) or [Druuge](Storywiki-Druuge), depending on how the story evolves.

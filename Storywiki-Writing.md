@@ -2,7 +2,7 @@
 
 These are the principles we are committed to follow when we are creating the story for this project:
 
-  * Remain coherent with the story in SC2. We can exceptionally stray aside if a really important element requires to stretch it a little bit, but we should try as much as possible to see every elements hinted in SC2 as the reality we are building from. Let's remember thousands of fans will look at this story with a lot of scrutiny and they will notice every details that doesn't match the original story. This means every writer will have to get familiar with the [timeline](Storywiki-Timeline.md).
+  * Remain coherent with the story in SC2. We can exceptionally stray aside if a really important element requires to stretch it a little bit, but we should try as much as possible to see every elements hinted in SC2 as the reality we are building from. Let's remember thousands of fans will look at this story with a lot of scrutiny and they will notice every details that doesn't match the original story. This means every writer will have to get familiar with the [timeline](Storywiki-Timeline).
 
   * Try to keep every races from SC2 into the story. Fans will want to know what happened to each of them. They may have a very secondary role, but we should try to meet our fan's curiosity. Also, think of the storylines as a gigantic puzzle. Keeping as many races as possible means more puzzle pieces. If we only provide races that are fully meaningful, we reduce the concept of exploration and make it evident that each race is meaningful to the story.  The more races, the more open anchors we can use to develop our story.
 
@@ -52,6 +52,6 @@ Collect written scripted conversations and test them
 
 The pages can provide additional information:
 
-  * [Writing tips](Storywiki-WritingTips.md)
-  * [Using Humor](Storywiki-Puns.md)
+  * [Writing tips](Storywiki-WritingTips)
+  * [Using Humor](Storywiki-Puns)
   * [Online Dialog Tool](http://mooses.nl/uqm/wip/js-dialogue/#)

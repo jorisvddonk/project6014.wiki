@@ -3,10 +3,10 @@
 This is your starting point to help us build the story.
 See below for some cues on how to create a good story.
 
-  * [Main background events in the galaxy](MainEvents.md)
-  * [How it starts...](HowItStarts.md)
-  * [Missions](Missions.md) -- A list of all the missions and side missions available
-  * [Starmap of truespace](Map.md)
+  * [Main background events in the galaxy](MainEvents)
+  * [How it starts...](HowItStarts)
+  * [Missions](Missions) -- A list of all the missions and side missions available
+  * [Starmap of truespace](Map)
 
 
 # Tips for writers #
@@ -24,7 +24,7 @@ Good long-term stories are built like an onion: in layers. From the player's per
 Let's assume all races from the original game may at some point still be used. If a races died, keep in mind they probably aren't fully extinct, unless the story specifically calls for this (and even there.. the galaxy is wide... the Shofixti were also believed to be extinct and look at them?)
 
 ### Keep all your options open ###
-To help us build a richer story, try to keep all your options open. When deciding on a possible plotline, make sure you create two new mystery for the player for each problem he solves. Each [mystery](SC2Mysteries.md) is a possible anchor for a future plotline, so keeping a lot of them handy makes t he writing process much easier.
+To help us build a richer story, try to keep all your options open. When deciding on a possible plotline, make sure you create two new mystery for the player for each problem he solves. Each [mystery](SC2Mysteries) is a possible anchor for a future plotline, so keeping a lot of them handy makes t he writing process much easier.
 In summary, no mission should ever feel totally finished and all loose end totally tied unless we are at the end of the story creation. Closing loose ends prematurely kills the creative process.
 
 ### Writing conversations comes last ###
@@ -40,7 +40,7 @@ Sometimes it's more useful to think of a storyline from the desired final outcom
 
 ### Avoid direct linear solutions ###
 Interesting missions cannot be solved with a simple solution. Good story lines requires multiple aliens, multiple devices, etc.
-In addition, it should feel like a tree branching off in different direction, rather than being linear. For example, in SC2, we need the Utwig bomb. That bomb can be obtained if you have the Utwig. Getting the Utwig requires you to get 3 separate items to repair the Ultron. Each item becomes its own sub mission, involving befriending the Traddash, for instance. The Pkunk were about to move and reunite with the [Yehat](Yehat.md). To save the Pkonk from destruction you needed to trigger a revolution within the [Yehat](Yehat.md), which required to revive the Shofixti, which required to perform a mission for the Vux. Good plotlines spans across multiple sub missions, and these should be inter-related to other missions in other plotlines. Think complex!
+In addition, it should feel like a tree branching off in different direction, rather than being linear. For example, in SC2, we need the Utwig bomb. That bomb can be obtained if you have the Utwig. Getting the Utwig requires you to get 3 separate items to repair the Ultron. Each item becomes its own sub mission, involving befriending the Traddash, for instance. The Pkunk were about to move and reunite with the [Yehat](Yehat). To save the Pkonk from destruction you needed to trigger a revolution within the [Yehat](Yehat), which required to revive the Shofixti, which required to perform a mission for the Vux. Good plotlines spans across multiple sub missions, and these should be inter-related to other missions in other plotlines. Think complex!
 
 ### New races must be designed carefully ###
-Any new races in P6014 must have a background story that explains why they were not present in the first episode in the original game. How did they arrive in our Galaxy? When? Why? If they were present already, why didn't we find them before? Can we link this new race to some of the previous history [hinted](SC2Mysteries.md) or mentioned in a conversation in the previous SC2?
+Any new races in P6014 must have a background story that explains why they were not present in the first episode in the original game. How did they arrive in our Galaxy? When? Why? If they were present already, why didn't we find them before? Can we link this new race to some of the previous history [hinted](SC2Mysteries) or mentioned in a conversation in the previous SC2?

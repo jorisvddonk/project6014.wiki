@@ -4,7 +4,7 @@
 
 ![http://story-creation.googlecode.com/svn/trunk/Wiki/credback-small.jpg](http://story-creation.googlecode.com/svn/trunk/Wiki/credback-small.jpg)
 
-_**NOTE:** This page used to be the mission page. It has gone through major changes but the original page has been kept for reference purposes [here](Storywiki-Missions.md)._
+_**NOTE:** This page used to be the mission page. It has gone through major changes but the original page has been kept for reference purposes [here](Storywiki-Missions)._
 
 ## Act I - The realization: Impeding Doom for our Galaxy ##
 
@@ -12,7 +12,7 @@ _**NOTE:** This page used to be the mission page. It has gone through major chan
 
 When the player starts the game, he/she is a hero from the Ur-Quan war. After successfully destroying the Sa-Matra, Zelnick (or Talana) are known to all the allied races of this corner of the galaxy for their roles in saving them from extermination.  As the most recognized face of the New Alliance of Free Stars, the player is a major celebrity, and has been chosen to be the fleshy face of the Chmmr-led government.
 
-The Chmmr make this decision after the fall of the [UrQuan](Storywiki-UrQuan.md), when they are still at the height of their benevolence, before their degradation. They recognizing that fleshy organics respond better to fellow fleshy organics, and individual minds respond better to other individuals, and not semi-hive minds. The player therefore carry the authority of the new Alliance leaders, the Chmrr, as well as their wishes, demands and decisions across the hyperspace to other races.
+The Chmmr make this decision after the fall of the [UrQuan](Storywiki-UrQuan), when they are still at the height of their benevolence, before their degradation. They recognizing that fleshy organics respond better to fellow fleshy organics, and individual minds respond better to other individuals, and not semi-hive minds. The player therefore carry the authority of the new Alliance leaders, the Chmrr, as well as their wishes, demands and decisions across the hyperspace to other races.
 
 ### Finding the gigantic disturbance at the edge of galaxy ###
 
@@ -28,7 +28,7 @@ As such, they dispatch you on various “primary missions” with plenty of info
 
 With each new mission, the player is asked to perform less than ethical deeds as the Chmrr slowly become paranoiac and revert into their own version of the Ur-Quan madness. At each mission, the player will be given options to refuse the missions or to accept it; and once the mission is at hand, to perform it partially, totally or to go against the Chmrr's order and take a more ethical choice.
 
-The missions should _not_ be linear; every few days the Chmrr may have a new demand on the player, even if the previous mission is not yet done. The mission presented by the Chmrr always "look" positive when described by them, but there are always darker aspects not mentioned by them and that the player is bound to discover if he digs deeper. (For instance, the Chmrr may ask the player to help the Boss of the Baul, but that would lead the player to help the [Baul](Storywiki-Baul.md) enslave a weak race - and their version is not presented to the player. He would need to dig deeper to save the Overboss instead).  It is in running these errands for the 'Good Guys' that you must come to grips that the Chmmr aren't all they've cracked up to be (no pun intended... okay, yeah it was)
+The missions should _not_ be linear; every few days the Chmrr may have a new demand on the player, even if the previous mission is not yet done. The mission presented by the Chmrr always "look" positive when described by them, but there are always darker aspects not mentioned by them and that the player is bound to discover if he digs deeper. (For instance, the Chmrr may ask the player to help the Boss of the Baul, but that would lead the player to help the [Baul](Storywiki-Baul) enslave a weak race - and their version is not presented to the player. He would need to dig deeper to save the Overboss instead).  It is in running these errands for the 'Good Guys' that you must come to grips that the Chmmr aren't all they've cracked up to be (no pun intended... okay, yeah it was)
 
 ### The Chmrr explorer is breaking down ###
 
@@ -72,7 +72,7 @@ You first key conversation is to convince the Earth commander of what you have s
 
 The earth commander will decide to help you discreetly in memory of all you did for Earth, even though he is not sure he really believes about this galaxy threat; but explains the consequences: the Chmrr have declared you outlaw and will punish any race that accepts to help you. He explains that you should not expect other races to be keen on helping you, since it's very risky. And you should minimize your appearance here at Earth, to avoid attracting the Chmrr attention on Earth.
 
-You are now a renegade, outlawed individual, wanted for subversion by the most powerful race in the galaxy and running for your life in a powerful but degrading and unreliable ship, while being the only being in the galaxy knowing about the impeding doom arriving at the edge of known space (the arrival of the [Nnngn](Storywiki-Nnngn.md)) and the strange corruption of the Chmrr.  You must find new races and convince old ones to help you investigate and counter this strange threat, but you now present a risk for any alien who helps you. And convincing races that both threats are real will not be easy.
+You are now a renegade, outlawed individual, wanted for subversion by the most powerful race in the galaxy and running for your life in a powerful but degrading and unreliable ship, while being the only being in the galaxy knowing about the impeding doom arriving at the edge of known space (the arrival of the [Nnngn](Storywiki-Nnngn)) and the strange corruption of the Chmrr.  You must find new races and convince old ones to help you investigate and counter this strange threat, but you now present a risk for any alien who helps you. And convincing races that both threats are real will not be easy.
 
 ### Creating new alliances and gathering an armada ###
 
@@ -81,7 +81,7 @@ It will become critical to get new ships into your armada since you no longer ha
 
 ### Finding a new ship ###
 
-The Airlou will hint at how you can help with the disturbance and offer several hints about the origin of it, the [Nnngn](Storywiki-Nnngn.md) (or the [Orz](Storywiki-Orz.md)?). The Arilou will explain that this galaxy has now unfortunately attracted the attention of this race because humans have played too much with the IDF and made themselves "smelly". Receiving this hint will allow you to go back to Earth and open a dialog option with the Earth Commander to learn about Project 6014, the top secret project that Corridor Nine team started a decade ago into Orz space to explore other dimensions.
+The Airlou will hint at how you can help with the disturbance and offer several hints about the origin of it, the [Nnngn](Storywiki-Nnngn) (or the [Orz](Storywiki-Orz)?). The Arilou will explain that this galaxy has now unfortunately attracted the attention of this race because humans have played too much with the IDF and made themselves "smelly". Receiving this hint will allow you to go back to Earth and open a dialog option with the Earth Commander to learn about Project 6014, the top secret project that Corridor Nine team started a decade ago into Orz space to explore other dimensions.
 
 The Arilou will direct the player toward the Orz space where a portal can be found that will "lead you where you must go, for the sake's of the galaxy sentient life". The indication provided by the Arilou should help the player enter Orz "playground" and from there, found a wormhole to the past, 20,000 years back into the Dynarri War, just as the last Taalo are being extinguished by the Ur-Quan.
 
@@ -103,5 +103,5 @@ This is the end of Act I. You now have a new (unusual!) ally which also will bec
 
 Below are the old story lines based on the original idea for the P6014 project, before the current wiki revisions.
 
-  * _**Original / old story**: The player found a device, the mysterious black orb, on a planet defended by Lurg ships. His Chmrr Explorer is teared down by the Lurg fleet and the player is left for dead on the planet, where he finds a new precursor vessel to start his quest. This is the old initial story  line, and can be read [here](Storywiki-OldHowItStarts.md)._
+  * _**Original / old story**: The player found a device, the mysterious black orb, on a planet defended by Lurg ships. His Chmrr Explorer is teared down by the Lurg fleet and the player is left for dead on the planet, where he finds a new precursor vessel to start his quest. This is the old initial story  line, and can be read [here](Storywiki-OldHowItStarts)._
   * 

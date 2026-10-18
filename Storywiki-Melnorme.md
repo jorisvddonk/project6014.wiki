@@ -1,12 +1,12 @@
 # Melnorme #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Melnorme/melnorme-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Melnorme/melnorme-000.png)
-  * **Connected races:** [Faz](Storywiki-Faz.md), [Spathi](Storywiki-Spathi.md)
+  * **Connected races:** [Faz](Storywiki-Faz), [Spathi](Storywiki-Spathi)
   * **Connected devices:**
   * **Mood:** Connected, Businessman, Informed
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Melnorme)
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/melnorm.html)
 
-  * **Alternate idea:** [Making Melnorme friendlier by changing them through time travel](Storywiki-MelnormeStory2.md).
+  * **Alternate idea:** [Making Melnorme friendlier by changing them through time travel](Storywiki-MelnormeStory2).
 
 ## Historical info ##
 

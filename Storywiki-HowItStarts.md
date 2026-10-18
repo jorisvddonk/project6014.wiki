@@ -27,4 +27,4 @@ The Chmmr have asked YOU to lead an expedition to travel to the distress site fa
 As you punch through the fabric of TrueSpace, you keep wondering... Are you ready for this?
 
 
-> _For the detailed skeleton of what follows next, consult the [Storylines](Storywiki-Storylines.md) introduction._
+> _For the detailed skeleton of what follows next, consult the [Storylines](Storywiki-Storylines) introduction._

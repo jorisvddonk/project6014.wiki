@@ -1,6 +1,6 @@
 # Melnorme #
 
-  * **Connected races:** [Faz](Faz.md), [Spathi](Spathi.md)
+  * **Connected races:** [Faz](Faz), [Spathi](Spathi)
   * **Connected devices:**
 
 ## Historical info ##

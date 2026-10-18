@@ -1,7 +1,7 @@
 # Faz #
 
-  * **Connected races:** [Melnorme](Melnorme.md), [Spathi](Spathi.md)
-  * **Connected devices:** [Slave-Shield Buster](SlaveShieldBuster.md) [Melnorme FunROM](MelnormeFunROM.md)
+  * **Connected races:** [Melnorme](Melnorme), [Spathi](Spathi)
+  * **Connected devices:** [Slave-Shield Buster](SlaveShieldBuster) [Melnorme FunROM](MelnormeFunROM)
 
 ## Historical Info ##
 

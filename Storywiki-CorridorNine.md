@@ -7,7 +7,7 @@
 
 Corridor Nine is the name of a top secret research and special operation division within Earth UN forces.
 
-This division is important in the story because one of their project, started four years ago, [project 6014](Project6014.md) sent several research teams to the Androsynth space, triggering some important underlying events that will affect the galaxy.
+This division is important in the story because one of their project, started four years ago, [project 6014](Project6014) sent several research teams to the Androsynth space, triggering some important underlying events that will affect the galaxy.
 The Arilou gave us some hints of this:
 
 > _"Our motives are multiple, our desires complex.

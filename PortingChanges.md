@@ -2,11 +2,11 @@
 
 ## Introduction ##
 
-Project 6014 forked from Ur-Quan Masters on October 17th 2008, from [revision 3093](https://code.google.com/p/project6014/source/detail?r=3093).  Further development has of course occurred in UQM, some of which is useful to us (bug fixes especially).  Recently we have begun to systematically port the changes in UQM after that date to Project 6014.
+Project 6014 forked from Ur-Quan Masters on October 17th 2008, from [revision 3093](https://github.com/jorisvddonk/project6014).  Further development has of course occurred in UQM, some of which is useful to us (bug fixes especially).  Recently we have begun to systematically port the changes in UQM after that date to Project 6014.
 
 The process for doing this is as follows.
 
-  1. A branch called uqm-import was created from trunk, containing the repository at the moment it was forked into Project 6014, i.e. it is identical to [revision 3093](https://code.google.com/p/project6014/source/detail?r=3093) from UQM, and contains no Project 6014 changes.
+  1. A branch called uqm-import was created from trunk, containing the repository at the moment it was forked into Project 6014, i.e. it is identical to [revision 3093](https://github.com/jorisvddonk/project6014) from UQM, and contains no Project 6014 changes.
   1. Revisions to UQM trunk from 3094 onwards will be replayed into uqm-import, in order.  No other changes to uqm-import will be made (especially not Project 6014-related changes!), except as necessary to make uqm-import reflect UQM at the given revision as accurately as possible.
   1. When a useful change from UQM is identified, the corresponding revision on uqm-import will be found.  It will then be "cherry picked" from uqm-import into trunk, using a command such as:
 > > svn merge -c USEFUL\_CHANGE\_REV ^/branches/uqm-import .
@@ -21,17 +21,17 @@ N.B. Merging changes involving file renames requires special care, so don't atte
 
 The original log for UQM: http://sc2.svn.sourceforge.net/viewvc/sc2/trunk/sc2/?view=log
 
-Corresponding log for uqm-import: http://code.google.com/p/project6014/source/list?path=/branches/uqm-import
+Corresponding log for uqm-import: https://github.com/jorisvddonk/project6014
 
-Original Project 6014 issue for porting changes: http://code.google.com/p/project6014/issues/detail?id=21 (now complete)
+Original Project 6014 issue for porting changes: https://github.com/jorisvddonk/project6014/issues (now complete)
 
-The Subversion replay script can be found at: http://code.google.com/p/ejrh/source/browse/trunk/utils/replay.py
+The Subversion replay script can be found at: https://web.archive.org/web/2015/http://code.google.com/p/ejrh/source/browse/trunk/utils/replay.py
 
 Usage is:
-  1. svn checkout https://project6014.googlecode.com/svn/branches/uqm-import/ uqm-import
+  1. svn checkout https://github.com/jorisvddonk/project6014/tree/uqm-import uqm-import
   1. In the uqm-import working copy, run: `replay.py PASSWORD`
 
-Password is found on https://code.google.com/hosting/settings
+Password is found on https://github.com/jorisvddonk/project6014
 
 
 ## Current state ##
@@ -40,6 +40,6 @@ Password is found on https://code.google.com/hosting/settings
 
 All extant revisions from UQM have been ported; the most recent is 3695 on 2011-09-09 21:36:34.
 
-Large changes involving content file renames have been merged into trunk, up to [r628](https://code.google.com/p/project6014/source/detail?r=628).  I believe all useful changes up to that point have been ported.
+Large changes involving content file renames have been merged into trunk, up to [r628](https://github.com/jorisvddonk/project6014).  I believe all useful changes up to that point have been ported.
 
 Revisions after that should be scanned for other useful changes.

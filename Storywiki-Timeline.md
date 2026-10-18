@@ -8,7 +8,7 @@ We do not know in what unit the time is measured. So year 2155 may well be 2155 
 
 ## 300,000 to 200,000 years ago / Precursor Time ##
 
-  * The age of the [Precursor](Precursor.md) star empire.
+  * The age of the [Precursor](Precursor) star empire.
   * Sa-Matra constructed
   * Base on Vela 2 built.
   * Slylandro contacted by Precursors.

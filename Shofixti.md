@@ -1,7 +1,7 @@
 # Shofixti #
 
-  * **Connected races:** [XenWeyi](XenWeyi.md)
-  * **Connected devices:** [Genesis Device](GenesisDevice.md)
+  * **Connected races:** [XenWeyi](XenWeyi)
+  * **Connected devices:** [Genesis Device](GenesisDevice)
 
 ## Historical info ##
 
@@ -20,7 +20,7 @@ The Shofixti fought valiantly, even when the Yehat withdrew from the war, leavin
 From that point on, the Shofixti race was considered extinct, except one particular Shofixti warrior, who -- with the help of the Captain -- was able to resurrect his people. In months, the reborn Shofixti were aiding the _New Alliance of Free Stars_ with higher numbers of trained crewmen to defeat the Ur-Quan. After their victory, the Shofixti had to realise that there is no home left for them, and they can't remain on Earth's Starbase forever. Options for relocation were plenty, however they didn't settle far from the Gorno constellation. The primary reason behind this was due to the superstitions of males: the Shofixti inherited and still believed in the ancestor worship of the Yehat. The new Shoguns -- who were also the spiritual leaders of their families -- refused the thought to resettle on worlds where "alien spirits are dwelling". The Thraddash, Ilwrath and Burvixese worlds were practically graveyards -- not to mention irradiated. The Yehat-Pkunk Queen offered the Pkunk homeworld to the Shofixti, and the Shoguns indeed went there to inspect the planet, but came back claiming that the place has "odd spiritual essence". They also feared that _Daikon_ -- a legendary hero of Shofixti myth -- would be dissatisfied when he returns, and finds out that the world all Shofixti is supposed to protect is no longer guarded (1).
 
 ... More coming soon ...
-![http://project6014.googlecode.com/svn/trunk/sc2/content/addons/hires4x/comm/shofixticolony/shofixtibase-000.png](http://project6014.googlecode.com/svn/trunk/sc2/content/addons/hires4x/comm/shofixticolony/shofixtibase-000.png)
+![https://github.com/jorisvddonk/project6014/blob/master/sc2/content/addons/hires4x/comm/shofixticolony/shofixtibase-000.png](https://github.com/jorisvddonk/project6014sc2/content/addons/hires4x/comm/shofixticolony/shofixtibase-000.png)
 
 ## Tanaka ##
 
@@ -34,7 +34,7 @@ Because of the various ways Shofixti society restricts female freedom, Hiruko --
 
 Hiruko's task is seemingly impossible to accomplish. She has to build up Shofixti civilization again, but that requires none less than the revival of Kyabetsu's ecosystem, while in the meantime her race is dying. She sent out several Scout patrols -- three of which didn't return -- to search for new lifeforms in this scientific endeavour, and to seek out civilizations that might have the terraforming knowledge the Alliance doesn't possess.
 
-To prove that he's not just a worthless male, the Captain has to deliver the [Genesis Device](GenesisDevice.md) to her. There are two possible results:
+To prove that he's not just a worthless male, the Captain has to deliver the [Genesis Device](GenesisDevice) to her. There are two possible results:
 
   * In case she gets the device in time, the Shofixti race can flourish again and Hiruko can grant the aid of the Shoguns -- which means cheaper crew again, and Scout vessels buildable at the Yehat-Pkunk Starbase.
   * In case the Captain can't solve the Shofixti case, the settlement will decline completely and the rest of the Shofixti patrols will be coerced by the Lurg to aid them in the last battle. The Yehat will fall into mourning and even if the Captain succeeded in helping them, the benefits of the Yehat alliance won't be accessible in the end.

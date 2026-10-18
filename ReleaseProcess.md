@@ -37,17 +37,17 @@ The last two benefit from compression by the compress\_uqm.py tool.  Steps for t
   1. Package the directory normally into a UQM file.
   1. Quickly test that the UQM file works by running the game with it.  It should be obvious if there are problems just starting a new game.
 
-(See [issue 57](http://code.google.com/p/project6014/issues/detail?id=57) for additional comments).
+(See [issue 57](https://github.com/jorisvddonk/project6014/issues) for additional comments).
 
 # Tagging the source #
 
 Once the packages (installers and content) are built, tested, and finalised, the source should be tagged.  Use a command like the following:
 
 ```
-svn copy -r REV https://project6014.googlecode.com/svn/trunk/ https://project6014.googlecode.com/svn/tags/X.Y.Z -m 'Make tag for release X.Y.Z.'
+svn copy -r REV https://github.com/jorisvddonk/project6014 https://github.com/jorisvddonk/project6014/releases -m 'Make tag for release X.Y.Z.'
 ```
 
-Where REV is the revision (as near as can be determined) that was packaged.  Use the [list of changes](http://code.google.com/p/project6014/source/list) to double check.  X.Y.Z is the version number as explained above.
+Where REV is the revision (as near as can be determined) that was packaged.  Use the [list of changes](https://github.com/jorisvddonk/project6014) to double check.  X.Y.Z is the version number as explained above.
 
 # Uploading the files #
 
@@ -55,7 +55,7 @@ Upload to Google Code and Joris's mirror.
 
 N.B. Google Code has a size limit of 200MB.  This means the hires4x file in particular may need to be split when hosted on that location.
 
-Update the [Downloads](Downloads.md) wiki page.
+Update the [Downloads](Downloads) wiki page.
 
 # Announcements #
 
@@ -64,11 +64,11 @@ This should be done with some coordination.  If possible,
   1. Do it when the above steps are mostly finalised.
   1. Agree on the text of the announcements with the team.
 
-The announcement text can be different for each location.  It should contain a link to the [Downloads](Downloads.md) page, and a short list of new features.  Depending on the location (e.g. in general discussion forums) it may contain some project background.
+The announcement text can be different for each location.  It should contain a link to the [Downloads](Downloads) page, and a short list of new features.  Depending on the location (e.g. in general discussion forums) it may contain some project background.
 
 Announcements should be made in these places at the very least:
 
-  1. Update the [Home page](http://code.google.com/p/project6014/) (using the Administer tab)
+  1. Update the [Home page](https://github.com/jorisvddonk/project6014) (using the Administer tab)
   1. Start announcement topics on the two forums:
     * [UQM Forums](http://forum.uqm.stack.nl/index.php?board=1.0) -- [example](http://forum.uqm.stack.nl/index.php?topic=5178.0).
     * [Pages of Now and Forever](http://www.star-control.com/community/viewforum.php?f=9) -- [example](http://www.star-control.com/community/viewtopic.php?f=9&t=668).

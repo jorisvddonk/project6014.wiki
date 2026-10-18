@@ -1,6 +1,6 @@
 # Melnorme call device #
 
-  * **Connected races:** [Melnorme](Melnorme.md)
+  * **Connected races:** [Melnorme](Melnorme)
   * **Connected Devices:**
 
 Once you reach Melnorme homeworld you get a device from them which acts like a hyperwave caster for calling Melnorme ships anywhere.

@@ -1,7 +1,7 @@
 # Orz #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Orz/orz-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Orz/orz-000.png)
-  * **Connected races:** [Ariloulaleelay](Storywiki-Ariloulaleelay.md), [Taalo](Storywiki-Taalo.md), [Androsynth](Storywiki-Androsynth.md)
-  * **Connected devices:** [StarPortals](StarPortals.md) to OrzSpace
+  * **Connected races:** [Ariloulaleelay](Storywiki-Ariloulaleelay), [Taalo](Storywiki-Taalo), [Androsynth](Storywiki-Androsynth)
+  * **Connected devices:** [StarPortals](StarPortals) to OrzSpace
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/orz.html)
 
 ## Historical info ##

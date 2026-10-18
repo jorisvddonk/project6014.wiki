@@ -1,6 +1,6 @@
 # FleeingRace #
 
-connected Races:**[KohrAh](Storywiki-KohrAh.md)**
+connected Races:**[KohrAh](Storywiki-KohrAh)**
 
 # Summary Info #
 

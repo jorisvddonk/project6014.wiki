@@ -1,16 +1,16 @@
 # Arilou Lalee'lay #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Arilou/arilou-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Arilou/arilou-000.png)
-  * **Connected races:** [Orz](Storywiki-Orz.md), [Taalo](Storywiki-Taalo.md)
-  * **Connected devices:** [TemporalWrapper](Storywiki-TemporalWrapper.md)
+  * **Connected races:** [Orz](Storywiki-Orz), [Taalo](Storywiki-Taalo)
+  * **Connected devices:** [TemporalWrapper](Storywiki-TemporalWrapper)
   * **Mood:** Eery, strange, all-knowing, secretive, old
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Arilou)
-  * **Conversations:** See the [SC2 Conversation Log](Storywiki-ArilouConversationLog.md)
+  * **Conversations:** See the [SC2 Conversation Log](Storywiki-ArilouConversationLog)
 
 ## Hints and Mysteries from previous game ##
 
   * The name of this race (by which it is known to humans) were given to them by children of the Celts.
   * This race considers humans to be very "short lived", a hint that they themselves have a much longer lifespan
-  * They have been protecting [Earthlings](Earthlings.md) for a long time. If they could they would have slave-shielded earth before for their safety, which is of great concerns to them:
+  * They have been protecting [Earthlings](Earthlings) for a long time. If they could they would have slave-shielded earth before for their safety, which is of great concerns to them:
 > _Your well-being is of paramount concern to every Arilou._
   * Earthlings are "unspoiled"
   * In Arilou Homeworld, on the surface, one can find many strange unmatched beauties but Humans aren't ready for them:
@@ -35,9 +35,9 @@
 
 Associate members of the NAFS, but they've disappeared so they are of no use to anyone it seems. The Arilou have closed down the naturally occurring QuasiSpace portal near Columbae.
 
-The new QS portal can be discovered by talking to [Melnorme](Storywiki-Melnorme.md). Upon going to QS you see there are no portals anymore, just Arilou homeworld. Another surprise if you were counting on finding the means of rapid transit.
+The new QS portal can be discovered by talking to [Melnorme](Storywiki-Melnorme). Upon going to QS you see there are no portals anymore, just Arilou homeworld. Another surprise if you were counting on finding the means of rapid transit.
 
-The Arilou are not pleased that you continue to fraternise with the Orz. They suspect that the gravity anomalies of truespace are Orz related (they're wrong; these are actually caused by the [Exotics](Exotics.md)).
+The Arilou are not pleased that you continue to fraternise with the Orz. They suspect that the gravity anomalies of truespace are Orz related (they're wrong; these are actually caused by the [Exotics](Exotics)).
 
 When trying to enter the Orzspace portal at Alpha Vulpeculae for the first time, Arilou stand guard and try to talk you out of it. If you try to force your way, the Arilou teleport you to safety via a temporary QS portal without asking. The next time you visit Arilou homeworld, they will (reluctantly) provide you tech to access OrzSpace if you press the matter, since they know now you're serious about going there. And they can't be babysitting you forever. OrzSpace can then be used for fast travel.
 
@@ -45,8 +45,8 @@ When trying to enter the Orzspace portal at Alpha Vulpeculae for the first time,
 
 ## Detailed info ##
 
-Why the Arilou have sealed off their QS portals is twofold: The motivation they give YOU is that they wish to shield [Earthlings](Earthlings.md) from the mysterious "Them" (the entity known as the Orz). They only give cryptic clues about "Them" and won't explain it in detail.
+Why the Arilou have sealed off their QS portals is twofold: The motivation they give YOU is that they wish to shield [Earthlings](Earthlings) from the mysterious "Them" (the entity known as the Orz). They only give cryptic clues about "Them" and won't explain it in detail.
 
-Whilst the first reason might well be true, it's only part of the truth: The Arilou are most interested in their own, secret agendas and don't want others to see too much. Now that the [UrQuan](Storywiki-UrQuan.md) menace is over, there is no reason why they should let you come and go into QS as you please.
+Whilst the first reason might well be true, it's only part of the truth: The Arilou are most interested in their own, secret agendas and don't want others to see too much. Now that the [UrQuan](Storywiki-UrQuan) menace is over, there is no reason why they should let you come and go into QS as you please.
 
 Whatever the hidden agendas of Arilou are, they won't reveal them. They sure seem like they want to keep humankind safe. But for what purpose?

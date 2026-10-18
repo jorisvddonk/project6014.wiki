@@ -23,7 +23,7 @@ The Lurgs infects only biological, breathing carbon-based races through some sor
 
 ### Feeding through psychic distress ###
 
-Because the hive mind amoeba is so huge, she need star and galaxy wide distress. Just ruining the life of a few thousands of sentient beings barely registers; she needs sustained negative emotions from millions if not billions of people to be channeled on a constant stream to grow and thrive. Hence, the Lurg agents act to corrupt governments in ways that triggers massive wars and huge despairs (think the [Utwig](Storywiki-Utwig.md)!) but also work at preserving their flock (the genocide of every sentient beings in the galaxy would be stupid as eventually it would kill the Hive Mind's very source of food).
+Because the hive mind amoeba is so huge, she need star and galaxy wide distress. Just ruining the life of a few thousands of sentient beings barely registers; she needs sustained negative emotions from millions if not billions of people to be channeled on a constant stream to grow and thrive. Hence, the Lurg agents act to corrupt governments in ways that triggers massive wars and huge despairs (think the [Utwig](Storywiki-Utwig)!) but also work at preserving their flock (the genocide of every sentient beings in the galaxy would be stupid as eventually it would kill the Hive Mind's very source of food).
 
 Hence she was probably working against the khor-ah - no point in killing all the food source. Possibly it was also working against the Urquan as well, because a miserable but ultimately safe shielded race brings only a limited source of despair. On the flip side, we could safely assume the are behind a plot that would cause a race to install pain device in themselves for 20,000 years!
 
@@ -72,4 +72,4 @@ In a course of thousands of years, the Lurg have seen no need to leave their unh
 
 > _The Prawn is a lower lifeform, genetically altered... designed by us to survive in the void of space._
 
-_**NOTE:** The [older version of the Lurg page](Storywiki-OldLurgs.md) can be found [here](Storywiki-OldLurgs.md) for reference only._
+_**NOTE:** The [older version of the Lurg page](Storywiki-OldLurgs) can be found [here](Storywiki-OldLurgs) for reference only._

@@ -1,6 +1,6 @@
 # Getting Technology #
 
-> _**Note:** The older version of this page can be found [here](Storywiki-OldResources.md). Since it has totally changed with the new story ideas, it has been moved away for clarity._
+> _**Note:** The older version of this page can be found [here](Storywiki-OldResources). Since it has totally changed with the new story ideas, it has been moved away for clarity._
 
 ## Chmrr Explorer Technologies ##
 

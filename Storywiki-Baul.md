@@ -1,6 +1,6 @@
 # Baul #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Baul/baul-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Baul/baul-000.png)
-  * **Connected races:** [Foon-Foon](Storywiki-FoonFoon.md), [Lurg](Storywiki-Lurg.md)
+  * **Connected races:** [Foon-Foon](Storywiki-FoonFoon), [Lurg](Storywiki-Lurg)
   * **Connected devices:**
 
 ## Historical info ##

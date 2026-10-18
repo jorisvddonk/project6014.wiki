@@ -6,4 +6,4 @@
 
 ## Summary info ##
 
-One of the only races, aside from the Chmrr, that are not susceptible to be infected by the [Lurg](Storywiki-Lurg.md), due to their radically different biology.
+One of the only races, aside from the Chmrr, that are not susceptible to be infected by the [Lurg](Storywiki-Lurg), due to their radically different biology.

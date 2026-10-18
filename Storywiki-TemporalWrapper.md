@@ -1,6 +1,6 @@
 # Temporal Wrapper #
 
-  * **Connected races:** [Taalo](Storywiki-Taalo.md), [Orz](Storywiki-Orz.md), [Ariloulaleelay](Storywiki-Ariloulaleelay.md)
+  * **Connected races:** [Taalo](Storywiki-Taalo), [Orz](Storywiki-Orz), [Ariloulaleelay](Storywiki-Ariloulaleelay)
   * **Connected Devices:**
 
 You need this to enter the Orzspace portals and not die. In the possession of the Arilou.

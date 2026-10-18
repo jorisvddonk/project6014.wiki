@@ -1,7 +1,7 @@
 # Taalo #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Taalo/taalo1.jpg](http://story-creation.googlecode.com/svn/trunk/Races/Taalo/taalo1.jpg)
-  * **Connected races:** [Ariloulaleelay](Storywiki-Ariloulaleelay.md), [Orz](Storywiki-Orz.md)
-  * **Connected devices:** [TaaloFix](TaaloFix.md) for Chmmr, [OrzSpaceEscapeDevice](Storywiki-OrzSpaceEscapeDevice.md)
+  * **Connected races:** [Ariloulaleelay](Storywiki-Ariloulaleelay), [Orz](Storywiki-Orz)
+  * **Connected devices:** [TaaloFix](TaaloFix) for Chmmr, [OrzSpaceEscapeDevice](Storywiki-OrzSpaceEscapeDevice)
   * **Background:** See the [Ultronomicon Files](http://wiki.uqm.stack.nl/Taalo)
 
 ## Are the Taalo really extinct? ##
@@ -67,7 +67,7 @@ Their bodies operate by the use of their electro-magnetic manipulation powers. O
 
 Being the only race that had a natural immunity to Dnyarri mind control, the Dnyarri viewed them as a threat and ordered their slaves to exterminate them. They were believed to be extinct ever since.
 
-When the Ur-Quan started finishing off Milieu members the Taalo were experimenting with Inter-Dimensional Fatigue technology. They slipped to a different dimension the [Orz](Storywiki-Orz.md) refer to as _"Pretty Space"_. The presence of the Taalo in _"Pretty Space"_ creates a phenomena -- a thorn in the paw of the Orz sentience -- in Orzspace similar to what Truespace gravity wells cause in Hyperspace. Through this phenomena the Taalo can be accessed.
+When the Ur-Quan started finishing off Milieu members the Taalo were experimenting with Inter-Dimensional Fatigue technology. They slipped to a different dimension the [Orz](Storywiki-Orz) refer to as _"Pretty Space"_. The presence of the Taalo in _"Pretty Space"_ creates a phenomena -- a thorn in the paw of the Orz sentience -- in Orzspace similar to what Truespace gravity wells cause in Hyperspace. Through this phenomena the Taalo can be accessed.
 
 The Taalo existence in "Pretty Space" is a rather calm one, despite the Orz' futile attempts at catching them there. The only two things they miss are the relative abundance of silicate formations in truespace and the potential to extend themselves by befriending others. They don't show signs of sorrow over this, yet still one would greatly improve their condition and do them a favor by getting them out of their current residence.
 

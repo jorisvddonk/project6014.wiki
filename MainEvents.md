@@ -11,8 +11,8 @@ Story writers should therefore think of these aspects when thinking about main e
 
 The following major events are currently happening in P6014:
 
-## The [Exotics](Exotics.md) are arriving in the Galaxy ##
+## The [Exotics](Exotics) are arriving in the Galaxy ##
 
-## The [Chmmr](Chmmr.md) are slowly getting insane and dying ##
+## The [Chmmr](Chmmr) are slowly getting insane and dying ##
 
 More large scale events are needed to improve the story.

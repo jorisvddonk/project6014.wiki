@@ -1,11 +1,11 @@
 # Xen-Weyi #
 ![http://story-creation.googlecode.com/svn/trunk/Races/XenWeyi/xenweyi-000.png](http://story-creation.googlecode.com/svn/trunk/Races/XenWeyi/xenweyi-000.png)
-  * **Connected races:** [Baul](Storywiki-Baul.md), [Shofixti](Storywiki-Shofixti.md)
-  * **Connected devices:** [GenesisDevice](GenesisDevice.md), [SlaveShieldBuster](Storywiki-SlaveShieldBuster.md)
+  * **Connected races:** [Baul](Storywiki-Baul), [Shofixti](Storywiki-Shofixti)
+  * **Connected devices:** [GenesisDevice](GenesisDevice), [SlaveShieldBuster](Storywiki-SlaveShieldBuster)
 
 ## Summary info ##
 
-You can hear about the existence of these guys from the [Melnorme](Storywiki-Melnorme.md).
+You can hear about the existence of these guys from the [Melnorme](Storywiki-Melnorme).
 
 **HISTORICAL INFO**
 

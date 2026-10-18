@@ -1,6 +1,6 @@
 # Slave shield buster #
 
-  * **Connected races:** [Chmmr](Chmmr.md), [Faz](Faz.md), [VUX](VUX.md), [Spathi](Spathi.md), [XenWeyi](XenWeyi.md)
+  * **Connected races:** [Chmmr](Chmmr), [Faz](Faz), [VUX](VUX), [Spathi](Spathi), [XenWeyi](XenWeyi)
   * **Connected Devices:**
 
 You can use this to free any race under a slave shield. The Faz, VUX and Xen-Weyi want to be freed, the Spathi don�t.

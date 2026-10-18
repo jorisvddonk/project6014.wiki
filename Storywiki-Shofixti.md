@@ -1,7 +1,7 @@
 # Shofixti #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Shofixti/shofixti-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Shofixti/shofixti-000.png)
-  * **Connected races:** [XenWeyi](Storywiki-XenWeyi.md), [Yehat](Storywiki-Yehat.md)
-  * **Connected devices:** [Genesis Device](GenesisDevice.md)
+  * **Connected races:** [XenWeyi](Storywiki-XenWeyi), [Yehat](Storywiki-Yehat)
+  * **Connected devices:** [Genesis Device](GenesisDevice)
   * **SC2 Dialogues** [Available here](http://uqm.stack.nl/diff/shofixt.html)
 
 ## Historical info ##
@@ -36,7 +36,7 @@ Because of the various ways Shofixti society restricts female freedom, Hiruko --
 
 Hiruko's task is seemingly impossible to accomplish. She has to build up Shofixti civilization again, but that requires none less than the revival of Kyabetsu's ecosystem, while in the meantime her race is dying. She sent out several Scout patrols -- three of which didn't return -- to search for new lifeforms in this scientific endeavour, and to seek out civilizations that might have the terraforming knowledge the Alliance doesn't possess.
 
-To prove that he's not just a worthless male, the Captain has to deliver the [Genesis Device](GenesisDevice.md) to her. There are two possible results:
+To prove that he's not just a worthless male, the Captain has to deliver the [Genesis Device](GenesisDevice) to her. There are two possible results:
 
   * In case she gets the device in time, the Shofixti race can flourish again and Hiruko can grant the aid of the Shoguns -- which means cheaper crew again, and Scout vessels buildable at the Yehat-Pkunk Starbase.
   * In case the Captain can't solve the Shofixti case, the settlement will decline completely and the rest of the Shofixti patrols will be coerced by the Lurg to aid them in the last battle. The Yehat will fall into mourning and even if the Captain succeeded in helping them, the benefits of the Yehat alliance won't be accessible in the end.

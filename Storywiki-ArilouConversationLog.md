@@ -42,9 +42,9 @@ the Tangible Wish... the Dark. Unfortunately, you are not yet... acclimated. Pre
   * _What are you doing here, in this region of space?_
   * We are many places, at many "times". This place is an easy place... one of the ten easy places. At different times, we explore different easy places. That is our way. Oh! I can see from the look in your eyes that I have confused you. I am silly. Please disregard my words.
   * _What are you exploring for in these "easy places"?_
-  * We seek to trap "[Nnngn](Storywiki-Nnngn.md)", but they dart and leap. YOU cannot trap "[Nnngn](Storywiki-Nnngn.md)"... do not even try. I do not think you can even touch them; you are not quite solid enough.
+  * We seek to trap "[Nnngn](Storywiki-Nnngn)", but they dart and leap. YOU cannot trap "[Nnngn](Storywiki-Nnngn)"... do not even try. I do not think you can even touch them; you are not quite solid enough.
   * _Okay, you trap these nungy things. Then what?_
-  * Why we let them go, of course! "[Nnngn](Storywiki-Nnngn.md)" do not like to be confined! Captain, these things we talk about... they are unimportant to you...  they are as dreams. Our words should address your universe... not ours.
+  * Why we let them go, of course! "[Nnngn](Storywiki-Nnngn)" do not like to be confined! Captain, these things we talk about... they are unimportant to you...  they are as dreams. Our words should address your universe... not ours.
 
 ### Arilou information and hints about current events ###
 

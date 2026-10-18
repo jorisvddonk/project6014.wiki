@@ -11,7 +11,7 @@ This can only be done with the help of the Chmrr, after they have been fixed and
 
 ## Linking with the events hinted at the end of SC2 ##
 
-We know from the [ending of SC2](Storywiki-HistoricalOverview.md) that you will eventually grow old with Talana on Unzervalt, and have little children who ask you how your story ended.
+We know from the [ending of SC2](Storywiki-HistoricalOverview) that you will eventually grow old with Talana on Unzervalt, and have little children who ask you how your story ended.
 We learn from this clip that you didn't make it back to Unzervalt immediately but was delayed for another adventure (this one!) and could only come back home 5 years later.
 
 ![http://story-creation.googlecode.com/svn/trunk/Wiki/ending-004.png](http://story-creation.googlecode.com/svn/trunk/Wiki/ending-004.png)

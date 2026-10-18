@@ -1,6 +1,6 @@
 # Burvixese #
 
-  * **Connected races:** [Druuge](Storywiki-Druuge.md), [Gg](Storywiki-Gg.md)
+  * **Connected races:** [Druuge](Storywiki-Druuge), [Gg](Storywiki-Gg)
   * **Connected devices:**
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Burvixese)
 

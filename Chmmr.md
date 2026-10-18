@@ -1,15 +1,15 @@
 # Chmmr #
 
-  * **Connected races:** [Mmrnmhrm](Mmrnmhrm.md), [Taalo](Taalo.md), [VUX](VUX.md), [Spathi](Spathi.md)
-  * **Connected devices:** [TaaloFix](TaaloFix.md), [MmrnmhrmFix](MmrnmhrmFix.md), [SlaveShieldBuster](SlaveShieldBuster.md)
+  * **Connected races:** [Mmrnmhrm](Mmrnmhrm), [Taalo](Taalo), [VUX](VUX), [Spathi](Spathi)
+  * **Connected devices:** [TaaloFix](TaaloFix), [MmrnmhrmFix](MmrnmhrmFix), [SlaveShieldBuster](SlaveShieldBuster)
 
 ## Summary info ##
 
 Core member and leader of the New Alliance of Free Stars (NAFS).
 
-The hybridisation of the two races was not complete due to premature interference by Zelnick's (your) [SunDevice](SunDevice.md) in Star Control II. They kind of work properly, they're doing a great job of hunting down [KohrAh](KohrAh.md). However they seem to not quite have developed the knack for race-relations. They have slave shielded VUX and [Mycon](Mycon.md) due to them being categorised as bad guys.
+The hybridisation of the two races was not complete due to premature interference by Zelnick's (your) [SunDevice](SunDevice) in Star Control II. They kind of work properly, they're doing a great job of hunting down [KohrAh](KohrAh). However they seem to not quite have developed the knack for race-relations. They have slave shielded VUX and [Mycon](Mycon) due to them being categorised as bad guys.
 
-The Chmmr are efficient, but at the cost of their "humanity": they're domineering and paranoid in their need to control all the NAFS races. In effect they've almost become the new [UrQuan](UrQuan.md).
+The Chmmr are efficient, but at the cost of their "humanity": they're domineering and paranoid in their need to control all the NAFS races. In effect they've almost become the new [UrQuan](UrQuan).
 
 As you pilot around the galaxy speaking to various races the Chmmr become suspicious that you're undermining them (which you are) and stop giving you resources. As the game develops the Chmmr actively try and disrupt your activities, and may try to incarcerate you at some point.
 
@@ -17,7 +17,7 @@ As you pilot around the galaxy speaking to various races the Chmmr become suspic
 
 While this is happening, random glitches and lapses start appearing in Chmmr dialogue. These oddities get more and more regular when time passes. The Chmmr also might randomly start aborting conversations / running away / attacking you. Finally, after some months, they crash completely. Their ships will stay as dead hulls in space, and Procyon starbase cannot be used anymore - there are just broken Chmmr bodies there.
 
-Due to their mechanical nature, the Chmmr are not dead. They may be fixed.  You need to find a fix for both the Mmrnmhrm part and the [Chenjesu](Chenjesu.md) part of the Chmmr and a means of delivering these fixes to all the Chmmr individuals . These fixes can be found at [MmrnmhrmMotherArk](MmrnmhrmMotherArk.md) and the Taalo who reside in Orzspace.
+Due to their mechanical nature, the Chmmr are not dead. They may be fixed.  You need to find a fix for both the Mmrnmhrm part and the [Chenjesu](Chenjesu) part of the Chmmr and a means of delivering these fixes to all the Chmmr individuals . These fixes can be found at [MmrnmhrmMotherArk](MmrnmhrmMotherArk) and the Taalo who reside in Orzspace.
 
 > (Why would the player fix the Chmmr when they were trying to incarcerate the player and his ship? Provide a good reason why the player would do this, and attempt to make it clear to him (other aliens asking the player to **please** fix the Chmmr for some reason or another?) -- jorisvddonk)
 

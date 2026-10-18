@@ -1,6 +1,6 @@
 # Gg #
 
-  * **Connected races:** [Druuge](Storywiki-Druuge.md), [Burvixese](Storywiki-Burvixese.md)
+  * **Connected races:** [Druuge](Storywiki-Druuge), [Burvixese](Storywiki-Burvixese)
   * **Connected devices:**
   * **Background:** see the [Ultronomicon files](http://wiki.uqm.stack.nl/Gg)
 
@@ -22,4 +22,4 @@ However, I'd imagine this could also be played for laughs. The player might ask 
 
 After the destruction of the Gg homeworld, A few surviving Gg scientists from a moon colony tried to escape from the Kohr Ah using a revolutionary subspace drive ship. They were caught in near the event horizon of a black hole (similar to Gateway).
 
-Should the protagonist rescue them, they will divulge the secret of the [Druuge](Storywiki-Druuge.md). The Gg number too few to respawn their race (they are not [Shofixti](Storywiki-Shofixti.md)) in the forseeable future, but may urge you to save the [Burvixese](Storywiki-Burvixese.md).
+Should the protagonist rescue them, they will divulge the secret of the [Druuge](Storywiki-Druuge). The Gg number too few to respawn their race (they are not [Shofixti](Storywiki-Shofixti)) in the forseeable future, but may urge you to save the [Burvixese](Storywiki-Burvixese).

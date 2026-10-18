@@ -1,8 +1,8 @@
 # Getting Technology #
 
-You�ll be able to upgrade your ship at the Earthling and [Syreen](Syreen.md) Star-bases. However you still need to find the technology to do it. The technology will come from two places:
+You�ll be able to upgrade your ship at the Earthling and [Syreen](Syreen) Star-bases. However you still need to find the technology to do it. The technology will come from two places:
 
-  1. [Melnorme](Melnorme.md) as in SC2 � but perhaps a more limited selection
+  1. [Melnorme](Melnorme) as in SC2 � but perhaps a more limited selection
   1. From ancient precursor finds littered throughout unknown space � probably a particular band of constellations.
 
 ## Tech retained from SC2 ##
@@ -38,7 +38,7 @@ So what if you never stumble across a power cell and always have a useless pea-s
 
 ## Melnorme tech ##
 
-Unfortunately your new [PrecursorShip](PrecursorShip.md) isn't compatible with the old Hellbore cannons and Shiva Furnaces etc, because the power conduits in your new ship are incompatible with the power output by BOTH regular dynamos and shivafurnaces. Due to the monocoque-design of the ship, the conduits cannot be modified without stripping the ship to atoms.
+Unfortunately your new [PrecursorShip](PrecursorShip) isn't compatible with the old Hellbore cannons and Shiva Furnaces etc, because the power conduits in your new ship are incompatible with the power output by BOTH regular dynamos and shivafurnaces. Due to the monocoque-design of the ship, the conduits cannot be modified without stripping the ship to atoms.
 
 The only weapons the techs could figure out how to fit and get working as bolt-on is a self-powered Fusion blaster equivalent; It�s got a bigger punch than ion cannon, but with no extra dynamos onboard, it�s recharge rate sucks. So no dynamos can be added to the ship, and you can�t improve their battery recharge rate until you buy more tech from the Melnorme, who just happen to have compatible technology on file... ;)
 

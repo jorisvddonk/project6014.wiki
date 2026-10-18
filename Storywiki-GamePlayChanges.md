@@ -2,21 +2,21 @@
 
 This page describes the changes in game play mechanics between UQM and Project6014.
 
-  * Player chooses their gender and can play as Captain Zelnick the [Earthling](Storywiki-Earthling.md) if male or Captain Talana the [Syreen](Storywiki-Syreen.md) if female
+  * Player chooses their gender and can play as Captain Zelnick the [Earthling](Storywiki-Earthling) if male or Captain Talana the [Syreen](Storywiki-Syreen) if female
 
-  * Bigger [Map](Storywiki-Map.md) now includes a large area below the regular SC2 map, counter-corward, where new races can be discovered. New starmap either has an additional level of zoom now, or can be panned to see it without having to make it smaller.
+  * Bigger [Map](Storywiki-Map) now includes a large area below the regular SC2 map, counter-corward, where new races can be discovered. New starmap either has an additional level of zoom now, or can be panned to see it without having to make it smaller.
 
   * Player will be able to go back in time and play the story over 20,000 years of timespan.
 
-  * [Combat](Storywiki-Combat.md) can now happen in regular melee mode (2 ships) or in Battlestar mode (An automated battlestar is present and your melee ships lunches from it. It can help you destroy your opponent but can also be your weakness as it becomes an easy prime target)
+  * [Combat](Storywiki-Combat) can now happen in regular melee mode (2 ships) or in Battlestar mode (An automated battlestar is present and your melee ships lunches from it. It can help you destroy your opponent but can also be your weakness as it becomes an easy prime target)
 
-  * The player's main 'workhorse' vehicule is now a slow moving mini-moon [battlestar](Battlestar.md) made of the Taalo satellite. [Modules](Modules.md) can be added to it to help its automated defenses during combat, carry automated repairs or improve all the ships it carries.
+  * The player's main 'workhorse' vehicule is now a slow moving mini-moon [battlestar](Battlestar) made of the Taalo satellite. [Modules](Modules) can be added to it to help its automated defenses during combat, carry automated repairs or improve all the ships it carries.
 
   * Using an additional menu option, the player can now speak at any time with his flagship's AI and get update on the ship damage status and auto-repair functions, clues and galaxy detection status. The flagship can take autonomous decisions in key moments during the story.
 
-  * In addition to their regular use, [resources](Storywiki-ResourceGathering.md) collected from mining on planets can now be used to finance top secret research & development projects on Earth by the Corridor Nine science team.  [R&D projects](ResearchProjects.md) can improve on other alien's [devices](Storywiki-Devices.md) and technologies, combine devices, and offer critical clues to missions.
+  * In addition to their regular use, [resources](Storywiki-ResourceGathering) collected from mining on planets can now be used to finance top secret research & development projects on Earth by the Corridor Nine science team.  [R&D projects](ResearchProjects) can improve on other alien's [devices](Storywiki-Devices) and technologies, combine devices, and offer critical clues to missions.
 
-  * Player can travel back in time 20,000 years ago during the [Sentient Milieu War](DynarriWar.md), where ancient races never seen before can be met and special items and devices can be found and brought back. Changes in the past affects the future and changes the course of the Galaxy.
+  * Player can travel back in time 20,000 years ago during the [Sentient Milieu War](DynarriWar), where ancient races never seen before can be met and special items and devices can be found and brought back. Changes in the past affects the future and changes the course of the Galaxy.
 
   * Bio data collected in the past are considered a different highly valued bio currency for Melnorme, allowing purchases of a new line of items and special negotiation with them.
 

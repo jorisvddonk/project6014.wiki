@@ -1,6 +1,6 @@
 # Old version of the Lurg #
 ![http://story-creation.googlecode.com/svn/trunk/Races/Lurg/lurg-000.png](http://story-creation.googlecode.com/svn/trunk/Races/Lurg/lurg-000.png)
-  * **Connected races:** [Vux](Storywiki-Vux.md), [Baul](Storywiki-Baul.md)
+  * **Connected races:** [Vux](Storywiki-Vux), [Baul](Storywiki-Baul)
   * **Connected devices:**
 
 ## Historical info ##
@@ -27,10 +27,10 @@ They were undercover participants in the outbreak of the Great War, for the sake
 
 In present day, the Lurg are involved in several conflicts around the rimward region of hyperspace, for the sake of increasing their chance of ultimate success. Examples are ...
 
-  * They exploited a weakness in the Chenjesu-Mmrnmhrm fusion and corrupted the [Chmmr](Storywiki-Chmmr.md), with the intent to destroy them, however they achieved a different result. The Chmmr psyche took an unexpected change, making them paranoid tyrants. The Lurg is still able to exploit this situation, and rearranged their schemes to cause Alliance-wide confusion.
-  * They secured [VUX](VUX.md) military material and personnel, hiding them away when the Chmmr was chasing them back towards Beta Luyten I, the VUX homeworld. They also rescued Sub-Commander DAX and made him their collaborator and the leader of the remaining VUX forces. DAX is now leading raids on the weaker [Syreen](Storywiki-Syreen.md) and [Earthling](Storywiki-Earthling.md) forces, in the hope that the Lurg will restore their freedom.
-  * One of their agents is posing as an influential [Kohr-Ah](Storywiki-KohrAh.md) leader called Rath. The agent used the Rath persona to amend the Eternal Doctrine and lead a fraction of the fleeing Kohr-Ah back to Alliance space, with the intent to weaken both the NAFS and the Kohr-Ah by tying down [Chmmr](Storywiki-Chmmr.md) and [Yehat](Storywiki-Yehat.md) forces.
-  * They assisted an ambitious [Baul](Storywiki-Baul.md) military leader (The Boss) in the subjugation of the Foon-Foon race. They traded a doomsday weapon for a Precursor device and promised more such trades in the future. The Baul would serve as easily led collaborators in the New Lurg Empire.
+  * They exploited a weakness in the Chenjesu-Mmrnmhrm fusion and corrupted the [Chmmr](Storywiki-Chmmr), with the intent to destroy them, however they achieved a different result. The Chmmr psyche took an unexpected change, making them paranoid tyrants. The Lurg is still able to exploit this situation, and rearranged their schemes to cause Alliance-wide confusion.
+  * They secured [VUX](VUX) military material and personnel, hiding them away when the Chmmr was chasing them back towards Beta Luyten I, the VUX homeworld. They also rescued Sub-Commander DAX and made him their collaborator and the leader of the remaining VUX forces. DAX is now leading raids on the weaker [Syreen](Storywiki-Syreen) and [Earthling](Storywiki-Earthling) forces, in the hope that the Lurg will restore their freedom.
+  * One of their agents is posing as an influential [Kohr-Ah](Storywiki-KohrAh) leader called Rath. The agent used the Rath persona to amend the Eternal Doctrine and lead a fraction of the fleeing Kohr-Ah back to Alliance space, with the intent to weaken both the NAFS and the Kohr-Ah by tying down [Chmmr](Storywiki-Chmmr) and [Yehat](Storywiki-Yehat) forces.
+  * They assisted an ambitious [Baul](Storywiki-Baul) military leader (The Boss) in the subjugation of the Foon-Foon race. They traded a doomsday weapon for a Precursor device and promised more such trades in the future. The Baul would serve as easily led collaborators in the New Lurg Empire.
   * They sabotaged the Shofixti scout missions to decrease their already slim chance of survival, preventing a boost in Alliance manpower.
 
 And of course, they try to unlock the powers of the Exotics, hiding in the threshhold of hyperspace, unreachable with normal hyperdrive. However they're unable to control them. In order to stop the Lurg the impending catastrophe, the Captain needs to assemble a number of devices that enables him to reason with the Exotics.
